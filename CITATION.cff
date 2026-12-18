@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this research repository, please cite the archived scientific release."
+title: "TP53 Mutation Associates with Higher ALDH1A1 RNA Expression in Acute Myeloid Leukemia"
+authors:
+  - family-names: "Vlahopoulos"
+    given-names: "Spiros"
+    orcid: "https://orcid.org/0000-0001-6245-3863"
+repository-code: "https://github.com/SVGB98/TP53-ALDH1A1-AML"
+preferred-citation:
+  type: generic
+  title: "TP53 Mutation Associates with Higher ALDH1A1 RNA Expression in Acute Myeloid Leukemia"
+  authors:
+    - family-names: "Vlahopoulos"
+      given-names: "Spiros"
+      orcid: "https://orcid.org/0000-0001-6245-3863"
+  doi: "10.5281/zenodo.25148922"
+  version: "2.0"
+  year: 2026
