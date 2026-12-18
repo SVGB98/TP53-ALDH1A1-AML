@@ -1,0 +1,411 @@
+TCGA-LAML TP53-ALDH1A1 EXTERNAL VALIDATION CONTRACT v1.0
+Date: 12 December 2026
+Status: FROZEN BEFORE TCGA-LAML ALDH1A1 EXPRESSION VALUES ARE INSPECTED
+
+1. PURPOSE
+
+This analysis is a prespecified external validation of the previously sealed
+Ochi AML and Beat AML observation that ALDH1A1 RNA expression is higher in
+TP53-mutant than TP53-wild-type AML.
+
+No TCGA-LAML ALDH1A1 expression value was inspected during construction,
+adjudication, audit, or freezing of the validation population.
+
+2. PRIMARY HYPOTHESIS
+
+Single prespecified primary endpoint:
+
+  ALDH1A1 total-gene RNA expression
+
+Prespecified direction:
+
+  TP53_MUT minus TP53_WT > 0
+
+Primary external hypothesis:
+
+  ALDH1A1 expression is higher in TP53_MUT than TP53_WT TCGA-LAML cases.
+
+The direction was fixed from the sealed Ochi and Beat AML results before any
+TCGA-LAML ALDH1A1 expression value was inspected.
+
+3. FROZEN TCGA-LAML POPULATION
+
+Population file:
+
+  E:\TCGA_LAML_TP53_ALDH1A1\TCGA_LAML_TP53_ALDH1A1_Validation_Population_v1.0.tsv
+
+Population SHA256:
+
+  A38310E9B41DD220152E3A9BA6F8CA8ED5486767ACDC13EFFBC94E2E1ECA1588
+
+Frozen population:
+
+  n = 170
+  TP53_MUT = 14
+  TP53_WT = 156
+
+Identity structure:
+
+  unique patients = 170
+  unique samples = 170
+  duplicate patients = 0
+
+All 170 selected samples have RNA-seq V2 coverage, mutation coverage, and
+presence in the frozen RSEM matrix header.
+
+All 170 are:
+  Primary samples;
+  sample type ID 3;
+  Acute Myeloid Leukemia;
+  somatic status Matched.
+
+4. TP53 CLASSIFICATION
+
+TP53_MUT:
+
+  A frozen mutation-covered sample is TP53_MUT if one or more TP53 variant
+  records are present for that exact tumor sample barcode in the source
+  mutation table.
+
+Frozen TP53_MUT count:
+
+  14 samples
+
+TP53 mutation evidence:
+
+  16 variant rows across 14 patients.
+
+All 16 TP53 records are:
+
+  Mutation_Status = Somatic
+  Verification_Status = Verified
+  Validation_Status = Valid
+  Sequence_Source = WXS
+
+Variant classes:
+
+  Frame_Shift_Del = 1
+  Frame_Shift_Ins = 2
+  Missense_Mutation = 9
+  Nonsense_Mutation = 1
+  Splice_Region = 1
+  Splice_Site = 2
+
+TP53_WT:
+
+  A frozen sample is TP53_WT only if it belongs to the mutation-covered
+  population and has no TP53 variant row in the source mutation table.
+
+Frozen TP53_WT count:
+
+  156 samples
+
+Absence of a TP53 row outside the mutation-covered population must not be
+interpreted as TP53_WT.
+
+5. SOURCE IDENTITIES
+
+TCGA-LAML mutation source:
+
+  E:\Study_Few\laml_tcga\laml_tcga\data_mutations.txt
+
+SHA256:
+
+  4BE9632521C38534CEB7D7AC44743E77E6DBC3A50BC07548183A06BD030F1192
+
+TCGA-LAML clinical patient source:
+
+  E:\Study_Few\laml_tcga\laml_tcga\data_clinical_patient.txt
+
+SHA256:
+
+  5DB6DE0D0CD4C8CBA8CE7E2523D54D314A3DBEC6DC7C52AA14AB43C374CDAB79
+
+TCGA-LAML clinical sample source:
+
+  E:\Study_Few\laml_tcga\laml_tcga\data_clinical_sample.txt
+
+SHA256:
+
+  F3994DD7D7B345E458CBEB1246B120317665C8E7CC61542458A53966FD92C8D2
+
+TCGA-LAML RNA-seq V2 RSEM matrix:
+
+  E:\Study_Few\laml_tcga\laml_tcga\data_mrna_seq_v2_rsem.txt
+
+SHA256:
+
+  3811155480DF8A73CEEF4AC86BAD311E395F679A7AECCDBCC55DF6BB0363694B
+
+TCGA-LAML RNA-seq V2 case list:
+
+  E:\Study_Few\laml_tcga\laml_tcga\case_lists\cases_RNA_Seq_v2_mRNA.txt
+
+SHA256:
+
+  362AC23253C20E333D784947065EED834EED3EBBB496A2BD47D6F5B1E787477B
+
+TCGA-LAML mutation-covered case list:
+
+  E:\Study_Few\laml_tcga\laml_tcga\case_lists\cases_sequenced.txt
+
+SHA256:
+
+  9A1402A2181953468AC55C7AB11E8E566E8D830002449B95C6409817A6D6D4F5
+
+6. EXPRESSION RESOURCE
+
+Primary expression source:
+
+  data_mrna_seq_v2_rsem.txt
+
+Matrix structure established before target inspection:
+
+  annotation columns = 2
+  expression sample columns = 173
+  unique expression sample IDs = 173
+
+All 170 frozen validation samples are present in the matrix.
+
+The primary executable may access only the ALDH1A1 row required by this
+contract.
+
+No genome-wide expression analysis is authorized.
+
+7. PRIMARY ANALYSIS
+
+Primary model:
+
+  ALDH1A1 ~ TP53_status
+
+Reference:
+
+  TP53_WT
+
+Primary effect:
+
+  TP53_MUT minus TP53_WT
+
+Covariance estimator:
+
+  HC3
+
+Report:
+
+  n
+  TP53_MUT
+  TP53_WT
+  mean_MUT
+  mean_WT
+  median_MUT
+  median_WT
+  raw mean difference
+  raw median difference
+  primary TP53 effect estimate
+  HC3 standard error
+  95% confidence interval
+  z statistic
+  conventional two-sided p-value
+  prespecified positive-direction one-sided p-value
+  Hedges g
+  rank-biserial effect size
+
+The primary inferential direction was frozen as positive before TCGA-LAML
+ALDH1A1 expression was inspected.
+
+8. MULTIPLICITY
+
+There is exactly one frozen primary endpoint:
+
+  ALDH1A1
+
+No multiplicity correction is required for this single primary validation
+test.
+
+No additional gene may be added to the validation family after ALDH1A1 values
+are opened.
+
+9. FULL LEAVE-ONE-PATIENT-OUT ROBUSTNESS
+
+Perform exact leave-one-patient-out analysis across all:
+
+  170 frozen patients
+
+Each iteration must use the identical frozen primary model and population
+definition, differing only by the single omitted patient.
+
+Report:
+
+  iterations = 170
+  minimum effect estimate
+  maximum effect estimate
+  whether every estimate remains positive
+  whether any 95% confidence interval excludes zero positively
+  whether every 95% confidence interval excludes zero positively
+
+10. LEAVE-ONE-TP53-MUTANT-OUT ROBUSTNESS
+
+Because the frozen TP53_MUT group contains only 14 patients, perform an
+additional prespecified leave-one-TP53-mutant-out analysis.
+
+Iterations:
+
+  14
+
+Each iteration must omit exactly one TP53_MUT patient and retain all other
+patients.
+
+Report:
+
+  iterations = 14
+  minimum effect estimate
+  maximum effect estimate
+  minimum lower 95% confidence bound
+  maximum upper 95% confidence bound
+  whether every estimate remains positive
+  whether every 95% confidence interval excludes zero positively
+
+11. SMALL-MUTANT-GROUP INTERPRETATION
+
+The TP53_MUT group contains 14 patients.
+
+Interpretation must emphasize:
+
+  direction of effect;
+  effect magnitude;
+  95% confidence interval;
+  standardized effect size;
+  rank-based effect size;
+  full leave-one-patient-out stability;
+  leave-one-TP53-mutant-out stability.
+
+A conventional p-value threshold must not override discordance in effect
+direction or robustness.
+
+12. CROSS-DATASET ROLE
+
+TCGA-LAML is a separately evaluated external validation population.
+
+The primary question is whether the previously frozen positive direction
+observed in Ochi and prospectively validated in Beat AML is also observed in
+TCGA-LAML.
+
+No numerical TCGA effect is required to equal either Ochi or Beat AML.
+
+Raw expression coefficients from different datasets must not be treated as
+directly interchangeable without independent evidence of measurement-scale
+comparability.
+
+13. INTERPRETATION RULE
+
+A positive TCGA-LAML result supports further external generalization of the
+TP53-mutant / ALDH1A1-high AML association.
+
+A null or negative result must be retained and reported transparently.
+
+A positive result does NOT establish:
+
+  direct TP53 transcriptional regulation of ALDH1A1;
+  causality;
+  mediation;
+  differentiation mechanism;
+  oxidative-stress or ferroptosis mechanism;
+  retinoid-metabolism mechanism;
+  treatment-induced regulation;
+  promoter or enhancer occupancy;
+  chromatin causality.
+
+14. ARID1A BOUNDARY
+
+ARID1A is not a primary or secondary endpoint in this TCGA-LAML validation.
+
+ARID1A expression must not be opened by the primary validation executable.
+
+The subgroup-N ARID1A observation remains context-specific and does not enlarge
+the TCGA-LAML validation family.
+
+15. PROHIBITED ADAPTIVE ANALYSES
+
+Before interpretation of the sealed primary result, do not:
+
+  inspect genome-wide ALDH1A1 correlations;
+  screen transcription factors;
+  screen chromatin remodelers;
+  screen pathways or gene sets;
+  optimize ALDH1A1 expression cutoffs;
+  change TP53 classification after seeing ALDH1A1;
+  drop individual TP53-mutant samples because of their ALDH1A1 values;
+  add covariates in response to the observed ALDH1A1 result;
+  perform unrestricted mediation analysis;
+  inspect ALDH1A1-specific chromatin;
+  select mechanisms according to statistical significance.
+
+16. TARGET FIREWALL
+
+This contract authorizes ALDH1A1 only.
+
+It does not authorize analysis of:
+
+  ARID1A
+  BCL2
+  CXCL1
+  NFKBIA
+  expression ratios involving those genes
+  genome-wide ALDH1A1 correlations
+  target-specific ATAC or other chromatin features
+  linked regulatory regions
+
+17. PRIOR DERIVED TCGA ARTIFACTS
+
+Existing TCGA DRA-derived manifests, harmonized expression files, model
+outputs, confirmation outputs, and previous analysis products are not inputs
+to this primary ALDH1A1 validation.
+
+Primary population construction and validation use only the source files and
+case lists identified in this contract.
+
+18. SOFTWARE ENVIRONMENT
+
+Rscript executable established before contract creation:
+
+  C:\Program Files\R\R-4.6.1\bin\Rscript.exe
+
+Verified R version:
+
+  R 4.6.1
+
+Any later executable must be independently SHA256-verified and parse-checked
+before execution.
+
+19. PRE-INTERPRETATION SEAL
+
+The implementation must write results to a new versioned output namespace.
+
+Before biological interpretation it must:
+
+  verify the contract SHA256;
+  verify the frozen-population SHA256;
+  verify all six source-file SHA256 identities;
+  confirm exactly 170 frozen cases;
+  confirm 14 TP53_MUT and 156 TP53_WT;
+  confirm 170 unique patients and 170 unique samples;
+  confirm all 170 samples are present in the RSEM matrix;
+  load only the ALDH1A1 expression row;
+  confirm exactly one ALDH1A1 feature row is used;
+  complete all 170 leave-one-patient-out iterations;
+  complete all 14 leave-one-TP53-mutant-out iterations;
+  write input provenance;
+  write QC;
+  write an output SHA256 manifest;
+  write a pre-interpretation seal;
+  terminate without biological interpretation.
+
+20. STOP RULE
+
+No TCGA-LAML ALDH1A1 expression value may be inspected until this contract has
+been written and SHA256 hash-locked.
+
+No additional gene or mechanism analysis is automatically authorized by any
+outcome of this validation.
+
+END OF CONTRACT v1.0

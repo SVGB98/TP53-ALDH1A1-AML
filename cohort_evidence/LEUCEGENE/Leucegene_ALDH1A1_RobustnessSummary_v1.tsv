@@ -1,0 +1,2 @@
+WilcoxonOneSidedP	WilcoxonW	ProbabilityOfSuperiority	RawTPMMeanDifference	RawTPMMedianDifference	PositiveDetectedN	PositiveDetectionFraction	ComparisonDetectedN	ComparisonDetectionFraction	DetectionFractionDifference	LOOIterations	LOOMinDeltaMean	LOOMaxDeltaMean	LOOPositiveDirectionCount	LOOWelchOneSidedPBelow0_05_Count
+5.77074856657178e-05	14418.5	0.660338905427067	13.9747868101672	4.43	55	1	394	0.992443324937028	0.00755667506297231	55	1.04943935177707	1.1968032038295	55	55

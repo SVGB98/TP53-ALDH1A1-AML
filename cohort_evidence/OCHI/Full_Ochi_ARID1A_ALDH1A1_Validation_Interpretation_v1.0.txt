@@ -1,0 +1,286 @@
+FULL-OCHI ARID1A/ALDH1A1 VALIDATION INTERPRETATION v1.0
+Date: 12 December 2026
+Status: FROZEN INTERPRETATION / UPSTREAM-MECHANISM SEARCH BOUNDED
+
+1. GOVERNING PROVENANCE
+
+Validation contract:
+  Full-Ochi_ARID1A_ALDH1A1_Validation_Contract_v1.0.txt
+
+Validation contract SHA256:
+  9E5F19BEA525BE96407946C20A04D0A35F5AD3A505F076419022EB34793753C9
+
+Frozen population:
+  Full_Ochi_AML_RNA_TP53_Validation_Population_v1.0.tsv
+
+Frozen population SHA256:
+  C526D1F7B12DFB90C03128D718FA509C25748AF7771B0976D344AA4239777C90
+
+Implementation:
+  Run_Full_Ochi_ARID1A_ALDH1A1_Validation_v1.0.0.R
+
+Implementation SHA256:
+  664815A7F1874B0BACFDC551C34E55EC7011CEE3D52989B260CF0B4D7CE77557
+
+Sealed output:
+  Full_Ochi_ARID1A_ALDH1A1_Validation_v1.0.0
+
+All manifested outputs were independently hash-verified before interpretation.
+
+
+2. POPULATION AND MODEL
+
+Full eligible Ochi AML RNA population:
+  n = 1366
+  TP53_MUT = 162
+  TP53_WT = 1204
+
+Kyoto:
+  TP53_MUT = 47
+  TP53_WT = 313
+
+Sweden:
+  TP53_MUT = 115
+  TP53_WT = 891
+
+Primary model:
+  expression ~ TP53_status + Cohort
+
+Reference:
+  TP53_WT
+
+Primary effect:
+  TP53_MUT minus TP53_WT
+
+Covariance:
+  HC3
+
+Multiplicity:
+  BH across exactly ARID1A and ALDH1A1
+
+
+3. ARID1A VALIDATION RESULT
+
+Prespecified hypothesis:
+  TP53_MUT minus TP53_WT < 0
+
+Observed pooled adjusted estimate:
+  +0.0477676680795567
+
+HC3 95% CI:
+  [-0.0181487135062768, 0.11368404966539]
+
+Two-sided p:
+  0.155512095631693
+
+Prespecified negative-direction p:
+  0.922243952184154
+
+Two-gene BH q:
+  0.155512095631693
+
+Hedges g:
+  +0.0975642712095746
+
+Rank-biserial:
+  +0.0587240063984249
+
+Cohort-specific effects:
+  Kyoto  = -0.00784823238256784
+  Sweden = +0.0700808293424388
+
+Leave-one-specimen-out:
+  1366 iterations
+  estimate range = [+0.0406370059313302, +0.0533730332486039]
+  every estimate in the prespecified negative direction = FALSE
+
+INTERPRETATION:
+  The full-Ochi analysis does not support a general TP53-associated
+  ARID1A-low RNA state.
+
+  The ARID1A-low observation in subgroup N is therefore treated as
+  subgroup-specific or context-dependent unless independently reproduced.
+
+  A general pathway of:
+    TP53 alteration -> lower ARID1A RNA
+  is not supported by this validation.
+
+
+4. ALDH1A1 VALIDATION RESULT
+
+Prespecified hypothesis:
+  TP53_MUT minus TP53_WT > 0
+
+Observed pooled adjusted estimate:
+  +2.15480668287226
+
+HC3 95% CI:
+  [1.79310996320279, 2.51650340254172]
+
+Two-sided p:
+  1.68119667674462e-31
+
+Prespecified positive-direction p:
+  8.4059833837231e-32
+
+Two-gene BH q:
+  3.36239335348924e-31
+
+Directional two-gene BH q:
+  1.68119667674462e-31
+
+Raw mean difference:
+  +2.15835756016007
+
+Raw median difference:
+  +2.25528210470455
+
+Hedges g:
+  +0.906962212971698
+
+Rank-biserial:
+  +0.489879414298019
+
+Cohort-specific effects:
+
+  Kyoto:
+    estimate = +2.62419715679661
+    95% CI = [1.85996676460286, 3.38842754899035]
+    p = 1.69569466945507e-11
+
+  Sweden:
+    estimate = +1.96648670148362
+    95% CI = [1.56344071004315, 2.36953269292408]
+    p = 1.14627093085705e-21
+
+Leave-one-specimen-out:
+  1366 iterations
+  estimate range = [+2.12217294030651, +2.19763742079969]
+  every estimate positive = TRUE
+  every 95% CI excludes zero positively = TRUE
+
+INTERPRETATION:
+  ALDH1A1-high is a strong, cross-cohort, specimen-robust TP53-associated
+  RNA state in the full Ochi AML population.
+
+  The result is not attributable to one specimen or one cohort.
+
+  Because subgroup N is contained within the full population, this is a
+  generalization audit within Ochi rather than a fully independent external
+  replication.
+
+
+5. REVISED ARID1A-ALDH1A1 INTERPRETATION
+
+The subgroup-N observations were:
+  ARID1A RNA lower
+  ALDH1A1 RNA higher
+
+The full-Ochi validation separates these observations:
+  ARID1A-low does not generalize.
+  ALDH1A1-high generalizes strongly.
+
+Therefore:
+  - ARID1A-low is not retained as the general upstream explanation for
+    ALDH1A1-high across Ochi AML.
+  - The full-Ochi data do not support general ARID1A-mediated derepression
+    of ALDH1A1.
+  - ARID1A may remain a subgroup-N-specific contextual candidate only.
+  - No mediation, promoter occupancy, or causal relationship is established.
+
+
+6. BOUNDED UPSTREAM-MECHANISM RECONSIDERATION
+
+No unbounded same-dataset search is authorized.
+
+The next upstream-mechanism stage is restricted to the following externally
+motivated candidate classes:
+
+A. TP53 functional-state relationship
+   Test whether ALDH1A1-high is associated with TP53 functional state without
+   assuming a direct transcriptional interaction.
+
+B. Differentiation or cell-state composition
+   Test whether ALDH1A1-high reflects a reproducible TP53-associated AML cell
+   state or differentiation program.
+
+C. Oxidative-stress and ferroptosis-resistance adaptation
+   Evaluate this as a mechanistic class because ALDH1A1 detoxifies reactive
+   aldehydes and has documented relevance to oxidant-stress resistance in AML.
+
+D. Retinoid-metabolism state
+   Evaluate ALDH1A1 in the context of retinaldehyde oxidation and retinoic-acid
+   metabolism, without assuming that catalytic activity follows RNA abundance.
+
+E. E2F/cell-cycle or autophagy-linked regulation
+   Retain only as an externally derived candidate class requiring AML-specific
+   support. Evidence from another cancer type is not treated as AML evidence.
+
+F. Post-transcriptional regulation
+   Retain a small, literature-defined microRNA candidate set only if frozen
+   before any corresponding Ochi values are opened.
+
+G. Treatment-induced chromatin activation
+   Consider only in data with documented treatment exposure or longitudinal
+   sampling. It must not be inferred from this baseline cross-sectional test.
+
+
+7. PRIORITY ORDER
+
+Priority 1:
+  Distinguish whether ALDH1A1-high represents a broad TP53-associated
+  differentiation/metabolic state rather than a single-gene regulatory event.
+
+Priority 2:
+  Seek independent external AML validation of the TP53_MUT/ALDH1A1-high
+  association.
+
+Priority 3:
+  If an upstream Ochi analysis is later authorized, freeze one small candidate
+  panel based on external evidence before opening values.
+
+ARID1A is not the default upstream candidate for the full-Ochi association.
+
+
+8. PROHIBITED SAME-DATASET ACTIONS
+
+Without a separately frozen contract, do not:
+
+  - screen all transcription factors against ALDH1A1;
+  - screen all chromatin remodelers;
+  - search all pathways or gene sets;
+  - optimize expression cutoffs;
+  - inspect ALDH1A1-correlated genes genome-wide;
+  - perform unrestricted mediation analysis;
+  - inspect ALDH1A1-specific ATAC peaks or linked regions;
+  - select mechanisms according to the smallest p-value;
+  - reinterpret subgroup N after seeing full-cohort candidate results.
+
+
+9. TARGET FIREWALL
+
+BCL2, CXCL1, NFKBIA, their ratios, target-specific chromatin, peaks, and linked
+regions remain outside this branch.
+
+This interpretation does not authorize opening them.
+
+
+10. SCIENTIFIC CONCLUSION
+
+The prespecified full-Ochi validation strongly supports ALDH1A1-high as a
+broad TP53-associated AML RNA state in Ochi.
+
+The companion ARID1A-low hypothesis was prospectively falsified at the
+full-population level.
+
+The upstream mechanism of ALDH1A1-high remains unresolved.
+
+Future work must distinguish:
+  - TP53 functional-state association;
+  - differentiation or cellular composition;
+  - metabolic and oxidant-stress adaptation;
+  - bounded transcriptional or post-transcriptional regulation.
+
+No causal mechanism is assigned by this record.
+
+END OF INTERPRETATION v1.0

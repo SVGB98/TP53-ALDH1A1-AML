@@ -1,0 +1,325 @@
+BEAT AML TP53-ALDH1A1 EXTERNAL VALIDATION RESULT MANIFEST v1.0
+Date: 12 December 2026
+Status: FROZEN POST-RESULT INTERPRETATION
+
+1. SCIENTIFIC PURPOSE
+
+This analysis prospectively tested in Beat AML the previously sealed Ochi
+observation that ALDH1A1 RNA expression is higher in TP53-mutant than
+TP53-wild-type AML.
+
+The Beat AML population, TP53 classification, endpoint, effect direction,
+and statistical analysis were frozen before any Beat AML ALDH1A1 expression
+value was inspected.
+
+
+2. GOVERNING CONTRACT
+
+File:
+  BeatAML_TP53_ALDH1A1_External_Validation_Contract_v1.0.txt
+
+SHA256:
+  9DEE9C9D9877D9DE3DA4EABCEB767B5AAD9D25E247EAE69018F419A2229DA7E8
+
+
+3. FROZEN POPULATION
+
+File:
+  BeatAML_TP53_ALDH1A1_Validation_Population_v1.0.tsv
+
+SHA256:
+  7214A2767C5C212F771C3AAB561CEE5434EABD479DA4743DFEA6CFB65A76F49C
+
+Population:
+  n = 409
+  TP53_MUT = 36
+  TP53_WT = 373
+
+Identity structure:
+  unique subjects = 409
+  unique RNA specimens = 409
+  unique DNA specimens = 409
+
+TP53_MUT evidence:
+  WES-supported = 34
+  clinical-review-only = 2
+
+All 409 cases passed the frozen RNA and DNA analysis/inclusion gates.
+
+
+4. SOURCE IDENTITIES
+
+Beat AML sample mapping SHA256:
+  5581140CEDD3348EC78BED878C27AA12C9538A5FAB115324B91CA56AA138F0FC
+
+Beat AML clinical summary SHA256:
+  BC692F647F93945E1CF883271AF5501BF75C8AF3E681676241093C198ED167AD
+
+Beat AML WES mutation table SHA256:
+  5A5A5EB8F492B1385AEBE85C490B9333F65590F09391A7C1951B04DD1DBA1680
+
+Beat AML normalized-expression matrix SHA256:
+  D5745B9DBF46DBA866A3C7370BB0BA73B363ECDD21E01CC1D916B4E3021E6F87
+
+
+5. EXECUTABLE PROVENANCE
+
+v1.0.0:
+  SHA256 =
+  2DCD50565181E5890EFEDB63B8F11CA4C2964EFAA038B60F4A978FBB97C0BB01
+
+  Status:
+  SHA256 identity verified.
+  R parse passed.
+  Execution attempted.
+  Execution stopped at the first contract-hash gate because named-versus-
+  unnamed R character vectors were compared with identical().
+  Expected and observed contract hash characters were identical.
+  No output namespace was created.
+  No ALDH1A1 expression value was accessed or interpreted.
+
+
+v1.0.1:
+  SHA256 =
+  B3842DBC9A2191E6E840A47D8F911A9293C55EC04DD1AE544BF6B68F79F3A232
+
+  Status:
+  Hash-comparison implementation corrected.
+  SHA256 identity verified.
+  R parse passed.
+  Not executed because its internal VERSION and output namespace still
+  retained v1.0.0 labels.
+
+
+v1.0.2:
+  File:
+  Run_BeatAML_TP53_ALDH1A1_External_Validation_v1.0.2.R
+
+  SHA256:
+  CCB5C1E7C3AECCF83CBF08263FAB2AC7893476E07E15D874C99786EB85BA3F1F
+
+  Status:
+  SHA256 identity verified.
+  R parse passed.
+  Executed successfully.
+  Results written and sealed.
+  Biological interpretation was not performed by the executable.
+
+
+6. SEALED OUTPUT
+
+Output namespace:
+  BeatAML_TP53_ALDH1A1_External_Validation_v1.0.2
+
+The generated SHA256SUMS.txt was independently checked after execution.
+
+Result:
+  all manifested computational outputs matched their recorded SHA256 values.
+
+QC confirmed:
+  implementation_version = 1.0.2
+  n = 409
+  TP53_MUT = 36
+  TP53_WT = 373
+  feature_count = 1
+  feature = ALDH1A1
+  model = ALDH1A1 ~ TP53_status
+  covariance = HC3
+  prespecified_direction = TP53_MUT_MINUS_TP53_WT_POSITIVE
+  LOO_complete = TRUE
+  ARID1A_loaded = NO
+  other_targets_loaded = NO
+  target_specific_chromatin_loaded = NO
+  biological_interpretation_performed = NO
+
+
+7. SEAL VERSION-LABEL ERRATUM
+
+The first line of ALDH1A1_preinterpretation_seal.txt incorrectly labels
+the seal as v1.0.0.
+
+The executed implementation was v1.0.2, as established by:
+  executable identity;
+  output namespace;
+  and validation QC.
+
+The original sealed outputs were left unchanged.
+
+Erratum file:
+  ALDH1A1_preinterpretation_seal_VERSION_ERRATUM_v1.0.txt
+
+Erratum SHA256:
+  FF0EA56F9B6DFF8AFCCC3C311CB66E8696F7CEB6EDEA3A2B498FCC25A923FBB3
+
+
+8. PRESPECIFIED PRIMARY HYPOTHESIS
+
+The frozen hypothesis was:
+
+  TP53_MUT minus TP53_WT > 0
+
+for:
+
+  ALDH1A1 total-gene normalized RNA expression
+
+This direction was specified from the sealed Ochi result before Beat AML
+ALDH1A1 expression values were inspected.
+
+
+9. BEAT AML PRIMARY RESULT
+
+Feature:
+  ALDH1A1
+
+Population:
+  n = 409
+  TP53_MUT = 36
+  TP53_WT = 373
+
+Mean expression:
+  TP53_MUT = 4.43254649861142
+  TP53_WT  = 2.35247921653073
+
+Median expression:
+  TP53_MUT = 4.51757290516618
+  TP53_WT  = 2.33239310962463
+
+Raw mean difference:
+  +2.08006728208068
+
+Raw median difference:
+  +2.18517979554155
+
+Hedges g:
+  +0.806812065686686
+
+Rank-biserial effect:
+  +0.444593386952636
+
+Primary TP53_MUT-minus-TP53_WT estimate:
+  +2.08006728208067
+
+HC3 standard error:
+  0.401495196211642
+
+95% confidence interval:
+  [1.29315115754001, 2.86698340662133]
+
+z:
+  5.18080241484184
+
+Two-sided p:
+  2.2093342197914e-7
+
+Prespecified positive-direction one-sided p:
+  1.1046671098957e-7
+
+Design:
+  columns = 2
+  rank = 2
+
+
+10. LEAVE-ONE-PATIENT-OUT ROBUSTNESS
+
+Iterations:
+  409
+
+Minimum TP53 effect estimate:
+  +1.94564832657516
+
+Maximum TP53 effect estimate:
+  +2.18952195646154
+
+Every estimate positive:
+  TRUE
+
+Any leave-one-out 95% CI excludes zero positively:
+  TRUE
+
+Every leave-one-out 95% CI excludes zero positively:
+  TRUE
+
+
+11. FROZEN INTERPRETATION
+
+The prespecified Beat AML external validation hypothesis was supported.
+
+ALDH1A1 expression was substantially higher in TP53-mutant than TP53-wild-type
+baseline AML cases.
+
+The direction was not selected after inspection of Beat AML ALDH1A1 values.
+
+The association showed:
+  a positive estimated effect;
+  a 95% confidence interval wholly above zero;
+  a substantial standardized effect;
+  concordant rank-based separation;
+  and complete leave-one-patient-out directional and inferential persistence.
+
+This constitutes prospective external validation in Beat AML of the
+TP53-mutant / ALDH1A1-high association previously observed in Ochi AML.
+
+
+12. CROSS-DATASET CONTEXT
+
+The sealed full-Ochi analysis previously showed:
+  ALDH1A1 TP53_MUT-minus-TP53_WT adjusted estimate = +2.15480668287226
+  Hedges g = +0.906962212971698
+  rank-biserial = +0.489879414298019
+
+Beat AML showed:
+  TP53_MUT-minus-TP53_WT estimate = +2.08006728208067
+  Hedges g = +0.806812065686686
+  rank-biserial = +0.444593386952636
+
+The directions and within-dataset standardized effects are concordant.
+
+Raw expression coefficients from Ochi and Beat AML must not be assumed to be
+directly interchangeable across datasets without separately establishing
+measurement-scale comparability.
+
+
+13. SCIENTIFIC BOUNDARY
+
+This validation establishes an external association.
+
+It does NOT establish:
+  direct TP53 regulation of ALDH1A1;
+  causality;
+  mediation;
+  differentiation mechanism;
+  oxidative-stress or ferroptosis mechanism;
+  retinoid-metabolism mechanism;
+  treatment-induced regulation;
+  promoter or enhancer occupancy;
+  chromatin causality.
+
+
+14. FIREWALL
+
+No additional Beat AML gene or mechanism is authorized by this manifest.
+
+In particular, the primary Beat AML validation did not inspect:
+  ARID1A
+  BCL2
+  CXCL1
+  NFKBIA
+  target-specific chromatin
+  genome-wide ALDH1A1 correlations
+
+Further analyses require a separately frozen hypothesis or validation
+contract.
+
+
+15. NEXT VALIDATION PRIORITY
+
+The preferred next external test is TCGA-LAML, using a separately constructed,
+expression-blind population and the same single prespecified direction:
+
+  ALDH1A1 TP53_MUT minus TP53_WT > 0
+
+No TCGA-LAML ALDH1A1 value should be inspected before that population and
+hypothesis are frozen.
+
+
+END OF RESULT MANIFEST v1.0

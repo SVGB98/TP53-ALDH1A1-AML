@@ -1,0 +1,238 @@
+TP53 MUTATION ASSOCIATES WITH HIGH ALDH1A1 RNA EXPRESSION IN ACUTE MYELOID LEUKEMIA
+
+DISCOVERY AND VALIDATION LINEAGE v2.0
+
+Purpose
+
+This document records the epistemic and validation lineage of the TP53-associated ALDH1A1-high RNA finding in acute myeloid leukemia (AML). Its purpose is to distinguish hypothesis generation, within-resource generalization, prospective external validation, and later independent validation. It does not add new biological analyses or reconstruct statistics.
+
+1. DRA-GUIDED LEAD GENERATION IN eCHROMA/OCHI
+
+The investigation began with DRA-guided assessment of an eCHROMA/Ochi AML subgroup. In that subgroup, reduced ARID1A RNA expression was observed among TP53-mutated samples. The ARID1A-low observation, together with prior biological considerations concerning ARID1A and ALDH1A1, motivated a focused examination of ALDH1A1 rather than an unrestricted genome-wide search.
+
+ALDH1A1 RNA expression was higher among TP53-mutated samples in the originating subgroup.
+
+Epistemic status at this stage:
+  HYPOTHESIS-GENERATING SUBGROUP OBSERVATION.
+
+No general AML-wide ARID1A or ALDH1A1 conclusion was assigned from the subgroup alone.
+
+2. PRESPECIFIED FULL-OCHI GENERALIZATION
+
+The ARID1A-low and ALDH1A1-high observations were next tested across the full eligible Ochi AML RNA population under a frozen validation analysis.
+
+Population:
+  n = 1,366
+  TP53_MUT = 162
+  TP53_WT  = 1,204
+
+The two candidate observations separated decisively.
+
+ARID1A-low did not generalize to the full eligible Ochi AML RNA population.
+
+ALDH1A1-high generalized strongly. The pooled adjusted ALDH1A1 TP53_MUT-minus-TP53_WT estimate was +2.15480668287226, with prespecified positive-direction P = 8.4059833837231e-32. All 1,366 leave-one-specimen-out estimates remained positive, and all corresponding 95% confidence intervals excluded zero positively.
+
+Epistemic status after this stage:
+  ARID1A-LOW: NOT GENERALIZED.
+  ALDH1A1-HIGH: STRONG FULL-OCHI GENERALIZATION.
+
+This stage is scientifically important because the validation process rejected one initially interesting subgroup observation while retaining the other. A general TP53 -> lower ARID1A -> ALDH1A1 derepression mechanism was therefore not retained.
+
+3. PROSPECTIVE EXTERNAL VALIDATION IN BEAT AML
+
+After the full-Ochi ALDH1A1 result was established, the Beat AML population, TP53 classification, ALDH1A1 endpoint, positive effect direction, and statistical analysis were frozen before Beat AML ALDH1A1 expression values were inspected.
+
+Population:
+  n = 409
+  TP53_MUT = 36
+  TP53_WT  = 373
+
+Prespecified direction:
+  TP53_MUT minus TP53_WT > 0
+
+Primary effect:
+  +2.08006728208067
+
+Prespecified positive-direction one-sided P:
+  1.1046671098957e-7
+
+The association retained complete leave-one-patient-out directional and positive-confidence-interval persistence.
+
+Epistemic status after this stage:
+  PROSPECTIVE EXTERNAL VALIDATION: SUPPORTED.
+
+The Beat AML analysis did not inspect ARID1A or expand to unrestricted alternative genes or mechanisms as part of the primary validation.
+
+4. PROSPECTIVE EXTERNAL VALIDATION IN TCGA-LAML
+
+After Ochi and Beat AML had established the positive direction, TCGA-LAML was tested using a separately frozen population and the same prespecified ALDH1A1 direction before TCGA-LAML ALDH1A1 values were inspected.
+
+Population:
+  n = 170
+  TP53_MUT = 14
+  TP53_WT  = 156
+
+TP53_WT was assigned within the mutation-covered population.
+
+Prespecified direction:
+  TP53_MUT minus TP53_WT > 0
+
+Primary effect:
+  +1471.8937198718
+
+Prespecified positive-direction one-sided P:
+  0.0179468547620438
+
+The effect remained positive in all 170 leave-one-patient-out analyses and all 14 leave-one-TP53-mutant-out analyses. Inferential robustness was not complete because some leave-one-out confidence intervals crossed zero.
+
+Epistemic status after this stage:
+  POSITIVE DIRECTIONAL EXTERNAL VALIDATION WITH LIMITED LEAVE-ONE-OUT CI ROBUSTNESS.
+
+At completion of this stage, the positive TP53-associated ALDH1A1-high direction had been established across Ochi, Beat AML, and TCGA-LAML.
+
+5. ZENODO v1 HISTORICAL FREEZE
+
+The three-resource discovery and validation record was deposited as the previous Zenodo version:
+
+  DOI: 10.5281/zenodo.25129090
+
+That published record constitutes the historical boundary preceding the later Leucegene validation. The v2 release does not rewrite that chronology; it extends it with a fourth independently validated AML resource and a strengthened four-cohort evidence layer.
+
+6. PROSPECTIVELY CONTRACTED LEUCEGENE VALIDATION
+
+Leucegene/GSE232129 was introduced after the preceding record had been frozen. Before ALDH1A1 expression was opened, the population, deterministic linkage, expression representation, endpoint, transformation, effect direction, statistical analysis, robustness analyses, and interpretation categories were prospectively fixed.
+
+Population:
+  n = 452
+
+Positive group:
+  TP53_CURATED_MUTATION_PRESENT
+  n = 55
+
+Comparison group:
+  NO_CURATED_TP53_MUTATION_REPORTED_IN_PORTAL
+  n = 397
+
+The comparison group was explicitly not promoted to genomically proven TP53_WT.
+
+Expression endpoint:
+  RSEM-unstranded TPM
+  log2(TPM + 1)
+
+Primary effect:
+  +1.14025911585719
+
+Ratio-scale equivalent:
+  2.20420608357589
+
+Primary one-sided Welch P:
+  0.000191930387963958
+
+One-sided Wilcoxon P:
+  5.77074856657178e-05
+
+Leave-one-positive-out robustness:
+  55/55 effects positive
+  55/55 one-sided P < 0.05
+
+Frozen interpretation:
+  SUPPORTIVE
+
+Epistemic status after this stage:
+  PROSPECTIVELY CONTRACTED EXTERNAL VALIDATION: SUPPORTIVE.
+
+7. FOUR-COHORT v2 EVIDENCE FREEZE
+
+After Leucegene validation, a new four-cohort release process was initiated under a frozen release contract.
+
+Previous Zenodo DOI:
+  10.5281/zenodo.25129090
+
+Reserved Zenodo v2 DOI:
+  10.5281/zenodo.25148922
+
+The authoritative evidence layer was rebuilt from verified source artifacts rather than recollection or reconstructed statistics. Source-provenance ambiguity was resolved explicitly for eCHROMA/Ochi, Beat AML, and TCGA-LAML, with published-Zenodo-recovered v1 artifacts preferred where applicable. Leucegene primary, robustness, human-readable result, integrity-seal, and implementation artifacts were separately bound to their proper provenance roles.
+
+The resulting authoritative evidence layer is:
+
+  FOUR_COHORT_EVIDENCE_TABLE_v2.1.1.tsv
+  SHA256: 2EDD9B9CE389387B9AF4CE54AD049DF54D9B8336E931B41FC323B899FDC411A8
+
+  FOUR_COHORT_EVIDENCE_PROVENANCE_v2.1.1.tsv
+  SHA256: 89795D06CE5699BBD1120CCDF5665C4DC7C4765C2353F4325B824F0DC99D3C81
+
+  FOUR_COHORT_EVIDENCE_QC_v2.1.1.tsv
+  SHA256: F754164166C77D79301F7AE974385BDEDFFD82A819C2091A0B4CB939B8FFD595
+
+Evidence-layer QC records:
+  Cohorts established = 4/4
+  Semantic anchors verified = YES
+  Statistics reconstructed = NO
+  Expression matrices reopened = NO
+  Cross-dataset raw-effect pooling = NO
+
+Epistemic status after this stage:
+  FOUR-COHORT CROSS-RESOURCE RNA ASSOCIATION: FROZEN.
+
+8. SCIENTIFIC SUMMARY FREEZE
+
+The human-readable four-cohort scientific summary was subsequently verified and frozen as:
+
+  SCIENTIFIC_SUMMARY_v2.0.txt
+  Bytes: 13,434
+  SHA256: 840BC5F7ACCF643319F0DFEC4B76BE5EE7CA6277E4A298FF7A0FF15633E3391C
+
+The scientific summary preserves both the strength of the four-cohort association and its mechanistic boundary.
+
+9. WHAT WAS KNOWN BEFORE EACH VALIDATION
+
+Before full-Ochi generalization:
+  The originating subgroup contained ARID1A-low and ALDH1A1-high observations associated with TP53 mutation status.
+
+Before Beat AML ALDH1A1 inspection:
+  ALDH1A1-high had strongly generalized across the full eligible Ochi population; ARID1A-low had not.
+
+Before TCGA-LAML ALDH1A1 inspection:
+  The positive ALDH1A1 direction had been established in Ochi and prospectively validated in Beat AML.
+
+Before Leucegene ALDH1A1 inspection:
+  The Ochi, Beat AML, and TCGA-LAML evidence chain had already been frozen, and the Leucegene population, representation, endpoint, direction, tests, robustness analyses, and interpretation rules were fixed prospectively.
+
+This ordering is central to interpretation. The external validation directions were not selected after seeing the corresponding validation-dataset ALDH1A1 results.
+
+10. CURRENT CLAIM BOUNDARY
+
+The lineage supports the following central conclusion:
+
+  Across eCHROMA/Ochi, Beat AML, TCGA-LAML, and Leucegene, TP53 mutation status is reproducibly associated with higher ALDH1A1 RNA expression in acute myeloid leukemia.
+
+The lineage does not establish:
+
+  - direct TP53 transcriptional regulation of ALDH1A1;
+  - causation;
+  - a general TP53 -> ARID1A -> ALDH1A1 mechanism;
+  - mediation by a specific pathway;
+  - that RNA abundance necessarily implies proportional protein abundance or enzymatic activity;
+  - whether the association arises primarily from malignant-cell-intrinsic state, differentiation/cell state, cellular composition, or combinations of these factors.
+
+Those unresolved questions define the next mechanistic phase. They do not reverse the four-cohort RNA-expression association established through the discovery-to-validation sequence recorded here.
+
+11. LINEAGE IN ONE SENTENCE
+
+DRA-guided subgroup observation -> prespecified full-Ochi generalization that retained ALDH1A1-high but rejected general ARID1A-low -> prospective Beat AML validation -> prospective TCGA-LAML validation -> Zenodo v1 historical freeze -> separately prospectively contracted Leucegene validation -> source-verified four-cohort v2 evidence freeze.
+
+RELEASE PROVENANCE
+
+Governing release contract:
+  TP53_ALDH1A1_AML_FourCohort_Release_v2.0_Contract.txt
+
+Governing contract SHA256:
+  D6FE0FB902E8FF47FC256EDB54B2990B90A06E8DE3FDB4116FDF5ABD0617E72B
+
+Previous Zenodo DOI:
+  10.5281/zenodo.25129090
+
+Reserved Zenodo v2 DOI:
+  10.5281/zenodo.25148922
+
+END OF DISCOVERY AND VALIDATION LINEAGE v2.0

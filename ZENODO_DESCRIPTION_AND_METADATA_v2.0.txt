@@ -1,0 +1,240 @@
+ZENODO DESCRIPTION AND METADATA v2.0
+
+Record version:
+2.0
+
+Reserved version DOI:
+10.5281/zenodo.25148922
+
+Previous version DOI:
+10.5281/zenodo.25129090
+
+1. TITLE
+
+TP53 mutation associates with high ALDH1A1 RNA expression in acute myeloid leukemia
+
+2. CREATOR
+
+Name:
+Spiros Vlahopoulos
+
+ORCID:
+0000-0001-6245-3863
+
+Affiliation:
+A' Department of Pediatrics,
+University Research Institute of Maternal and Child Health and Precision Medicine,
+National and Kapodistrian University of Athens,
+Thivon & Livadias 8 Str., Athens, 11527, Greece
+
+3. VERSION
+
+2.0
+
+4. DESCRIPTION / ABSTRACT
+
+Across four separately analyzed acute myeloid leukemia (AML) resources, TP53 mutation status is reproducibly associated with higher ALDH1A1 RNA expression.
+
+The evidence sequence began with a DRA-guided observation in an eCHROMA/Ochi AML subgroup. Subsequent prespecified full-population analysis separated the originating observations: ARID1A-low did not generalize, whereas ALDH1A1-high generalized strongly across the full eligible Ochi AML RNA population.
+
+The full-Ochi analysis included 1,366 samples (162 TP53_MUT and 1,204 TP53_WT). The adjusted TP53_MUT-minus-TP53_WT ALDH1A1 estimate was +2.15480668287226, with prespecified positive-direction P = 8.4059833837231e-32. All 1,366 leave-one-specimen-out estimates remained positive, and all corresponding 95% confidence intervals excluded zero positively.
+
+The ALDH1A1-high direction was then tested prospectively in Beat AML. The frozen Beat AML population included 409 samples (36 TP53_MUT and 373 TP53_WT). The primary TP53_MUT-minus-TP53_WT estimate was +2.08006728208067, with prespecified positive-direction one-sided P = 1.1046671098957e-7. Leave-one-patient-out analysis showed complete directional and positive-confidence-interval persistence.
+
+A second prospective external validation was performed in TCGA-LAML. The mutation-covered RNA population included 170 patients (14 TP53_MUT and 156 TP53_WT). The primary TP53_MUT-minus-TP53_WT RSEM-scale estimate was +1471.8937198718, with prespecified positive-direction one-sided P = 0.0179468547620438. The effect remained positive in all 170 leave-one-patient-out analyses and all 14 leave-one-TP53-mutant-out analyses. Some leave-one-out confidence intervals crossed zero, and the TCGA-LAML result is therefore retained as positive directional external validation with limited leave-one-out CI robustness.
+
+A fourth validation was subsequently conducted in Leucegene/GSE232129 under a separately frozen prospective contract. The analysis included 452 samples: 55 classified as TP53_CURATED_MUTATION_PRESENT and 397 as NO_CURATED_TP53_MUTATION_REPORTED_IN_PORTAL. The latter category is not relabelled as genomically proven TP53_WT.
+
+Using RSEM-unstranded TPM and a prespecified log2(TPM + 1) endpoint, the Leucegene positive-minus-comparison mean difference was +1.14025911585719, corresponding to a ratio-scale quantity of 2.20420608357589. The prespecified one-sided Welch P value was 0.000191930387963958; the one-sided Wilcoxon P value was 5.77074856657178e-05. All 55 leave-one-positive-out analyses retained both the positive direction and one-sided P < 0.05.
+
+The four resources use different population definitions, TP53 classification procedures, expression representations, and measurement scales. Raw expression coefficients are therefore not pooled or assumed to be numerically interchangeable across resources. The cross-cohort finding rests on reproducibility of the prespecified biological direction, cohort-specific inference, and robustness.
+
+The evidence establishes a reproducible association between TP53 mutation status and high ALDH1A1 RNA expression in AML. It does not establish direct TP53 transcriptional regulation of ALDH1A1, causation, ARID1A mediation, protein abundance, enzymatic activity, or the cellular mechanism responsible for the association.
+
+The principal open mechanistic question arising from this record is:
+
+"What shared consequence of TP53 mutation enables the ALDH1A1-high RNA phenotype to recur across acute myeloid leukemia populations with differing chromatin, differentiation, and cellular-composition states?"
+
+This question is motivated by recurrence of the TP53-associated ALDH1A1-high RNA direction across distinct AML resources. The present record does not establish which molecular or cellular mechanism produces that convergence, nor does it claim that a harmonized ALDH1A1-specific chromatin, differentiation, and cellular-composition analysis has been performed across all four resources.
+
+5. SHORT DESCRIPTION
+
+A provenance-controlled four-resource AML evidence record showing reproducible association of TP53 mutation status with higher ALDH1A1 RNA expression across eCHROMA/Ochi, Beat AML, TCGA-LAML, and Leucegene, with prospective external validation and explicit causal and cross-dataset interpretation boundaries.
+
+6. KEYWORDS
+
+acute myeloid leukemia
+AML
+TP53
+p53
+TP53 mutation
+ALDH1A1
+RNA expression
+transcriptomics
+eCHROMA
+Ochi
+Beat AML
+TCGA-LAML
+Leucegene
+GSE232129
+external validation
+cross-cohort validation
+reproducibility
+biomarker research
+cancer biology
+DRA
+
+7. RESOURCE CHARACTERIZATION
+
+Recommended characterization:
+Research output / dataset and computational evidence package
+
+The package is an evidence and reproducibility record, not a clinical diagnostic or treatment-guidance product.
+
+8. CENTRAL SCIENTIFIC CLAIM
+
+Across eCHROMA/Ochi, Beat AML, TCGA-LAML, and Leucegene, TP53 mutation status is reproducibly associated with higher ALDH1A1 RNA expression in acute myeloid leukemia.
+
+9. INTERPRETIVE BOUNDARY
+
+Supported:
+- TP53-associated ALDH1A1-high RNA direction in all four evaluated AML resources;
+- full-population generalization beyond the originating Ochi subgroup;
+- prospective external validation in Beat AML;
+- prospective external validation in TCGA-LAML;
+- separately prospectively contracted validation in Leucegene;
+- robustness to individual-sample omission, with the explicitly retained TCGA-LAML CI-persistence limitation.
+
+Not established:
+- direct TP53 regulation of ALDH1A1;
+- a universal mechanistic property shared by all TP53 mutations;
+- TP53 mutation as the sole or root cause of ALDH1A1 RNA elevation;
+- ARID1A-mediated derepression as the general mechanism;
+- a TP53 -> ARID1A -> ALDH1A1 pathway;
+- mediation by a defined molecular pathway;
+- ALDH1A1 protein abundance or enzymatic activity;
+- clinical utility;
+- whether the association primarily reflects malignant-cell-intrinsic state, differentiation, cellular composition, or combinations of these processes.
+
+10. COHORT-SPECIFIC CLASSIFICATION NOTE
+
+Ochi, Beat AML, and TCGA-LAML retain the TP53_MUT / TP53_WT definitions established within their respective frozen source analyses.
+
+Leucegene uses TP53_CURATED_MUTATION_PRESENT versus NO_CURATED_TP53_MUTATION_REPORTED_IN_PORTAL. The Leucegene comparison category must not be relabelled as genomically proven TP53_WT.
+
+11. CROSS-DATASET SCALE NOTE
+
+Raw expression coefficients from Ochi, Beat AML, TCGA-LAML, and Leucegene are not assumed to be directly numerically interchangeable. No raw-effect pooling across the four resources is performed in this release.
+
+12. AUTHORITATIVE RELEASE FILES
+
+TP53_ALDH1A1_AML_FourCohort_Release_v2.0_Contract.txt
+SHA256: D6FE0FB902E8FF47FC256EDB54B2990B90A06E8DE3FDB4116FDF5ABD0617E72B
+
+FOUR_COHORT_EVIDENCE_TABLE_v2.1.1.tsv
+SHA256: 2EDD9B9CE389387B9AF4CE54AD049DF54D9B8336E931B41FC323B899FDC411A8
+
+FOUR_COHORT_EVIDENCE_PROVENANCE_v2.1.1.tsv
+SHA256: 89795D06CE5699BBD1120CCDF5665C4DC7C4765C2353F4325B824F0DC99D3C81
+
+FOUR_COHORT_EVIDENCE_QC_v2.1.1.tsv
+SHA256: F754164166C77D79301F7AE974385BDEDFFD82A819C2091A0B4CB939B8FFD595
+
+SCIENTIFIC_SUMMARY_v2.0.txt
+SHA256: 840BC5F7ACCF643319F0DFEC4B76BE5EE7CA6277E4A298FF7A0FF15633E3391C
+
+DISCOVERY_AND_VALIDATION_LINEAGE_v2.0.txt
+SHA256: FC7344F3120B56CB68B472255862405F730BCD8586668CA921AA561F2D6D6089
+
+METHODS_AND_LIMITATIONS_v2.0.txt
+SHA256: F4ACE8121FAE0A37AA92971E2CE535E81A6D84AF8B942A5BC89665CA917C2656
+
+README_v2.0.txt
+SHA256: 90A122583172227BBD9E6CB76FA3925BB956FC1E0B825987BB58D0B28E1E2BBD
+
+13. VERSION RELATIONSHIP
+
+Previous published version:
+10.5281/zenodo.25129090
+
+Reserved DOI for this version:
+10.5281/zenodo.25148922
+
+This release is a new version of the prior TP53-ALDH1A1 AML evidence record. The previous version remains part of the historical discovery and validation provenance.
+
+14. RELATED IDENTIFIER INTENT
+
+Relationship to 10.5281/zenodo.25129090: New version of the previous record. The Zenodo version chain should remain intact rather than treating v2 as an unrelated research object.
+
+15. CITATION GUIDANCE
+
+Preferred title:
+TP53 mutation associates with high ALDH1A1 RNA expression in acute myeloid leukemia
+
+Creator:
+Spiros Vlahopoulos
+
+ORCID:
+0000-0001-6245-3863
+
+Version:
+2.0
+
+DOI:
+10.5281/zenodo.25148922
+
+Citation formatting should ultimately use the citation generated by the published Zenodo v2 record so that publication date and final repository metadata are represented exactly.
+
+16. AFFILIATION
+
+A' Department of Pediatrics
+University Research Institute of Maternal and Child Health and Precision Medicine
+National and Kapodistrian University of Athens
+Thivon & Livadias 8 Str.
+Athens, 11527
+Greece
+
+17. LICENSING
+
+License:
+TO BE SET EXPLICITLY DURING FINAL RELEASE ASSEMBLY AND ZENODO METADATA REVIEW.
+
+No license identifier is frozen by this metadata document unless and until the final release inventory and applicable source/code licensing constraints have been reviewed.
+
+18. PUBLICATION DATE
+
+Publication date:
+DO NOT FREEZE IN ADVANCE.
+
+Use the final publication date recorded for the Zenodo v2 release.
+
+19. ACCESS
+
+Intended access:
+Open, subject to final file-inventory and licensing review.
+
+This statement does not override any third-party restrictions that may apply to underlying source datasets. The release should contain only artifacts that are appropriate for redistribution.
+
+20. FINAL METADATA BOUNDARIES
+
+Before publication, verify exact title, creator spelling, ORCID, affiliation, reserved DOI, previous-version relationship, version number, resource type, final description, licensing, keywords, final file inventory, access status, and all related identifiers.
+
+Do not infer licensing terms for third-party datasets or redistribute source data merely because those data were used in the analyses.
+Do not describe this record as establishing a causal TP53-ALDH1A1 mechanism.
+Do not relabel the Leucegene comparison population as TP53_WT.
+Do not pool or directly compare source-specific raw expression coefficients across the four resources.
+
+21. RELEASE STATUS
+
+Scientific evidence layer: FROZEN
+Scientific summary: FROZEN
+Discovery and validation lineage: FROZEN
+Methods and limitations: FROZEN
+README: FROZEN
+Final public-file inventory: NOT YET FROZEN
+Final top-level SHA256 manifest: NOT YET CREATED
+Final release archive: NOT YET BUILT
+Zenodo upload: NOT YET AUTHORIZED
+Zenodo publication: NOT YET AUTHORIZED
+
+END OF ZENODO DESCRIPTION AND METADATA v2.0

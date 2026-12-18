@@ -1,0 +1,148 @@
+FULL-OCHI ARID1A/ALDH1A1 VALIDATION CONTRACT v1.0
+Date: 12 December 2026
+Status: FROZEN BEFORE FULL-OCHI ARID1A OR ALDH1A1 EXPRESSION VALUES ARE INSPECTED
+
+1. PURPOSE
+
+Validate whether the subgroup-N directional observations generalize across the full eligible Ochi AML RNA population.
+
+This is a prespecified validation analysis. The full-Ochi analysis includes subgroup-N cases and therefore is not an independent external replication.
+
+2. FROZEN POPULATION
+
+Population file:
+  Full_Ochi_AML_RNA_TP53_Validation_Population_v1.0.tsv
+
+Population SHA256:
+  C526D1F7B12DFB90C03128D718FA509C25748AF7771B0976D344AA4239777C90
+
+Eligible AML RNA population:
+  n = 1366
+  TP53_MUT = 162
+  TP53_WT = 1204
+
+By cohort:
+  Kyoto: TP53_MUT = 47; TP53_WT = 313
+  Sweden: TP53_MUT = 115; TP53_WT = 891
+
+Unique specimen IDs = 1366.
+Unique RNA IDs = 1366.
+
+Population membership must not change according to ARID1A or ALDH1A1 expression values.
+
+3. INPUT PROVENANCE
+
+TP53 adjudication bridge SHA256:
+  1F981AED3C4AD6476D73CC3F22D91615787172337FBC1F2162ABCD9CF639638D
+
+Matched RNA-ATAC manifest SHA256:
+  C9EE895287FAF418F94F61CE9D0470E80338ACAF921CA924D22131C70D5AFC56
+
+Batch-corrected RNA matrix SHA256:
+  E4455E10569B9CA3998D6DE070346E2DA023331CD9501D127C62A69CE2DC4F3A
+
+4. PRESPECIFIED FEATURES AND DIRECTIONS
+
+Only two total-gene RNA features are authorized:
+  ARID1A
+  ALDH1A1
+
+Primary directional hypotheses:
+  ARID1A:  TP53_MUT minus TP53_WT < 0
+  ALDH1A1: TP53_MUT minus TP53_WT > 0
+
+Both hypotheses must be retained and reported regardless of outcome.
+
+5. PRIMARY MODEL
+
+For each gene:
+  expression ~ TP53_status + Cohort
+
+Reference level:
+  TP53_WT
+
+Primary effect:
+  TP53_MUT minus TP53_WT
+
+Covariance:
+  HC3
+
+The design has been independently verified as full rank:
+  rows = 1366
+  columns = 3
+  rank = 3
+
+6. REQUIRED PRIMARY OUTPUTS
+
+For each gene report:
+  n
+  TP53_MUT n
+  TP53_WT n
+  mutant and WT means and medians
+  raw mean and median differences
+  adjusted TP53 effect
+  HC3 SE
+  95% CI
+  two-sided p
+  prespecified directional one-sided p
+  Hedges g
+  rank-biserial effect size
+
+7. MULTIPLICITY
+
+ARID1A and ALDH1A1 constitute one frozen two-hypothesis validation family.
+
+Apply BH correction across exactly these two primary two-sided tests.
+
+Raw and BH-adjusted p-values must both be reported.
+
+No gene may be removed from the multiplicity family according to its observed result.
+
+8. COHORT-SPECIFIC CONCORDANCE
+
+Because both TP53 classes occur in both cohorts, report TP53_MUT-minus-TP53_WT effects separately within:
+  Kyoto
+  Sweden
+
+Prespecified expected directions:
+  ARID1A negative in Kyoto and Sweden
+  ALDH1A1 positive in Kyoto and Sweden
+
+Cohort-specific checks are robustness/replication-within-study assessments and do not replace the pooled cohort-adjusted primary model.
+
+9. ROBUSTNESS
+
+Perform exact leave-one-specimen-out analysis for both genes across the full 1366-case population.
+
+Report for each gene:
+  number of iterations
+  minimum and maximum adjusted effect
+  whether every estimate retains the prespecified direction
+  whether any and every 95% CI excludes zero in the prespecified direction
+
+Directional persistence does not by itself establish statistical support.
+
+10. INTERPRETATION BOUNDARY
+
+Permitted conclusions concern association and directional concordance only.
+
+This validation cannot by itself establish:
+  TP53 causally regulates ARID1A or ALDH1A1;
+  ARID1A causally represses ALDH1A1 in AML;
+  ARID1A mediates a TP53-associated ALDH1A1 effect;
+  chromatin occupancy or remodeling at the ALDH1A1 locus;
+  a temporal regulatory switch.
+
+11. FIREWALL
+
+This validation authorizes ARID1A and ALDH1A1 total-gene RNA only.
+
+It does not authorize BCL2, CXCL1, NFKBIA, target ratios, target-specific ATAC peaks, or linked regulatory regions.
+
+12. STOP RULE
+
+The implementation must write, hash-lock, and pre-interpretation-seal all validation outputs before biological interpretation.
+
+No additional target analysis may be opened automatically.
+
+END OF FULL-OCHI ARID1A/ALDH1A1 VALIDATION CONTRACT v1.0

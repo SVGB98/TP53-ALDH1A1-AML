@@ -1,0 +1,739 @@
+TP53 MUTATION ASSOCIATES WITH HIGH ALDH1A1 RNA EXPRESSION
+IN ACUTE MYELOID LEUKEMIA
+
+METHODS AND LIMITATIONS v2.0
+
+
+1. PURPOSE AND SCOPE
+
+This document defines the methodological and interpretive boundaries of the
+four-cohort TP53-ALDH1A1 AML evidence record.
+
+The record integrates evidence from:
+
+  1. eCHROMA/Ochi;
+  2. Beat AML;
+  3. TCGA-LAML; and
+  4. Leucegene/GSE232129.
+
+The central cross-cohort observation is that ALDH1A1 RNA expression is higher
+in the TP53-mutated, TP53-positive, or corresponding cohort-defined positive
+group than in the respective comparison group.
+
+The analyses establish an RNA-expression association.
+
+They do not establish causation, direct transcriptional regulation, mediation,
+protein abundance, enzymatic activity, or the cellular mechanism producing the
+association.
+
+
+2. GOVERNING EVIDENCE LAYER
+
+The authoritative four-cohort evidence source for this release is:
+
+  FOUR_COHORT_EVIDENCE_TABLE_v2.1.1.tsv
+
+SHA256:
+
+  2EDD9B9CE389387B9AF4CE54AD049DF54D9B8336E931B41FC323B899FDC411A8
+
+Its provenance record is:
+
+  FOUR_COHORT_EVIDENCE_PROVENANCE_v2.1.1.tsv
+
+SHA256:
+
+  89795D06CE5699BBD1120CCDF5665C4DC7C4765C2353F4325B824F0DC99D3C81
+
+Its QC record is:
+
+  FOUR_COHORT_EVIDENCE_QC_v2.1.1.tsv
+
+SHA256:
+
+  F754164166C77D79301F7AE974385BDEDFFD82A819C2091A0B4CB939B8FFD595
+
+The semantic evidence build established:
+
+  cohorts expected = 4;
+  cohorts with source established = 4;
+  semantic anchors verified = YES;
+  statistics reconstructed = NO;
+  expression matrices reopened = NO;
+  cross-dataset raw-effect pooling = NO.
+
+The present document does not recompute any cohort statistic.
+
+
+3. CROSS-COHORT DESIGN PRINCIPLE
+
+The four resources are treated as independent evidence settings rather than
+as components of a single pooled expression dataset.
+
+No raw expression coefficient is assumed to have a common numerical scale
+across all four resources.
+
+No cross-dataset raw-effect meta-analysis is performed by this record.
+
+The principal cross-cohort comparison therefore emphasizes:
+
+  - effect direction;
+  - cohort-specific primary inference;
+  - within-dataset effect magnitude where defined;
+  - rank-based or standardized evidence where available;
+  - robustness to individual-sample omission;
+  - prospective versus discovery status;
+  - and replication across independent AML resources.
+
+This design prevents apparent numerical agreement between incompatible raw
+expression scales from being interpreted as biological equivalence.
+
+
+4. eCHROMA/OCHI: DISCOVERY AND FULL-POPULATION GENERALIZATION
+
+The eCHROMA/Ochi branch contains both the originating discovery context and
+the subsequent full-population generalization test.
+
+An initial subgroup analysis identified lower ARID1A RNA and higher ALDH1A1
+RNA in TP53-mutated samples.
+
+The ARID1A-low observation, together with prior biological considerations
+concerning ARID1A and ALDH1A1, motivated focused assessment of ALDH1A1.
+
+The subsequent full-Ochi analysis was prespecified and used the full eligible
+Ochi AML RNA population:
+
+  n = 1,366
+  TP53_MUT = 162
+  TP53_WT  = 1,204
+
+The primary model was:
+
+  expression ~ TP53_status + Cohort
+
+The reference was:
+
+  TP53_WT
+
+The primary ALDH1A1 effect was:
+
+  TP53_MUT minus TP53_WT
+
+with the prespecified direction:
+
+  > 0
+
+The pooled adjusted ALDH1A1 estimate was:
+
+  +2.15480668287226
+
+The prespecified positive-direction P value was:
+
+  8.4059833837231e-32
+
+Cohort-specific effects were positive in both contributing Ochi cohorts.
+
+Leave-one-specimen-out assessment included 1,366 iterations.
+
+The effect range was:
+
+  [+2.12217294030651, +2.19763742079969]
+
+Every leave-one-specimen-out estimate remained positive, and every
+corresponding 95% confidence interval excluded zero positively.
+
+The companion ARID1A-low hypothesis did not generalize to the full eligible
+Ochi population.
+
+Accordingly:
+
+  ALDH1A1-high is retained as the generalized RNA association;
+
+  ARID1A-low is not retained as a general full-population TP53-associated
+  finding;
+
+  and ARID1A-mediated derepression is not assigned as the general mechanism
+  of ALDH1A1-high.
+
+
+5. BEAT AML: PROSPECTIVE EXTERNAL VALIDATION
+
+Beat AML was used as an external validation resource after the positive
+ALDH1A1 direction had been established in Ochi.
+
+The population, TP53 classification, endpoint, effect direction, and
+statistical analysis were frozen before Beat AML ALDH1A1 expression values
+were inspected.
+
+The frozen population comprised:
+
+  n = 409
+  TP53_MUT = 36
+  TP53_WT  = 373
+
+The endpoint was:
+
+  ALDH1A1 total-gene normalized RNA expression
+
+The model was:
+
+  ALDH1A1 ~ TP53_status
+
+with HC3 covariance estimation.
+
+The prespecified direction was:
+
+  TP53_MUT minus TP53_WT > 0
+
+The primary estimate was:
+
+  +2.08006728208067
+
+The prespecified positive-direction one-sided P value was:
+
+  1.1046671098957e-7
+
+The rank-biserial effect was:
+
+  +0.444593386952636
+
+The result showed complete leave-one-patient-out directional and positive-CI
+persistence.
+
+The validation was therefore classified as supported.
+
+The Beat AML expression coefficient remains source-scale specific and is not
+assumed numerically interchangeable with Ochi, TCGA-LAML, or Leucegene.
+
+
+6. TCGA-LAML: PROSPECTIVE EXTERNAL VALIDATION
+
+TCGA-LAML was tested after the Ochi and Beat AML positive results were already
+established.
+
+The positive direction was frozen before TCGA-LAML ALDH1A1 expression was
+inspected.
+
+The validation population comprised:
+
+  n = 170
+  TP53_MUT = 14
+  TP53_WT  = 156
+
+The population consisted of mutation-covered primary AML patients represented
+in the RNA-seq V2 RSEM expression resource under the frozen source criteria.
+
+TP53_WT was assigned within this mutation-covered population.
+
+The single primary endpoint was:
+
+  ALDH1A1 total-gene RSEM RNA expression
+
+The model was:
+
+  ALDH1A1 ~ TP53_status
+
+with HC3 covariance estimation.
+
+The frozen direction was:
+
+  TP53_MUT minus TP53_WT > 0
+
+The primary estimate was:
+
+  +1471.8937198718
+
+The prespecified positive-direction one-sided P value was:
+
+  0.0179468547620438
+
+The rank-biserial effect was:
+
+  +0.663919413919414
+
+The effect remained positive in:
+
+  all 170 leave-one-patient-out analyses;
+
+and:
+
+  all 14 leave-one-TP53-mutant-out analyses.
+
+Inferential leave-one-out robustness was not complete.
+
+Some leave-one-out confidence intervals crossed zero, including within the
+prespecified leave-one-TP53-mutant-out analysis.
+
+The frozen interpretation is therefore:
+
+  POSITIVE DIRECTIONAL EXTERNAL VALIDATION WITH LIMITED
+  LEAVE-ONE-OUT CI ROBUSTNESS.
+
+This qualification is part of the evidence record and is not overridden by
+the stronger robustness observed in other cohorts.
+
+
+7. LEUCEGENE/GSE232129: PROSPECTIVELY CONTRACTED EXTERNAL VALIDATION
+
+Leucegene was assessed after the preceding Ochi, Beat AML, and TCGA-LAML
+record had been frozen.
+
+Before ALDH1A1 expression was inspected, the Leucegene analysis prospectively
+froze:
+
+  - sample/population linkage;
+  - TP53 group definitions;
+  - expression representation;
+  - primary endpoint;
+  - transformation;
+  - effect direction;
+  - primary inference;
+  - robustness analyses; and
+  - interpretation categories.
+
+Expression-file inventory established:
+
+  452 unique samples;
+  452 RSEM-unstranded sample files;
+  452 readcount sample files;
+  278 RSEM-stranded sample files;
+  no duplicate RSEM-unstranded sample mappings;
+  no duplicate readcount mappings;
+  no filename-mapping collisions.
+
+The complete RSEM-unstranded representation was selected for the primary
+analysis rather than restricting the cohort to the incomplete stranded subset.
+
+The final validation population comprised:
+
+  n = 452
+
+Positive group:
+
+  TP53_CURATED_MUTATION_PRESENT
+  n = 55
+
+Comparison group:
+
+  NO_CURATED_TP53_MUTATION_REPORTED_IN_PORTAL
+  n = 397
+
+The comparison group is explicitly not relabeled:
+
+  TP53_WT
+
+because absence of a curated TP53 mutation report in the portal is not treated
+as equivalent to independently demonstrated genomic wild-type status.
+
+The expression endpoint was:
+
+  ALDH1A1 RSEM-unstranded TPM
+
+with transformation:
+
+  log2(TPM + 1)
+
+The primary effect was:
+
+  mean positive minus mean comparison
+
+with prespecified positive direction.
+
+The observed effect was:
+
+  +1.14025911585719
+
+on the log2(TPM+1) scale.
+
+The corresponding ratio-scale quantity was:
+
+  2.20420608357589
+
+The primary Welch result was:
+
+  one-sided P = 0.000191930387963958
+
+with:
+
+  two-sided P = 0.000383860775927916
+
+and two-sided 95% confidence interval:
+
+  [0.532536596434745, 1.74798163527963]
+
+The prespecified Wilcoxon robustness analysis gave:
+
+  one-sided P = 5.77074856657178e-05
+
+Leave-one-positive-out testing included:
+
+  55 iterations.
+
+All 55 retained a positive effect.
+
+All 55 retained one-sided P < 0.05.
+
+The delta-mean range was:
+
+  [1.04943935177707, 1.1968032038295]
+
+The frozen interpretation was:
+
+  SUPPORTIVE.
+
+
+8. TP53 CLASSIFICATION IS COHORT-SPECIFIC
+
+The phrase "TP53 mutation" in the cross-cohort scientific title describes the
+shared biological axis under study.
+
+It does not imply that all four resources used an identical mutation-calling,
+coverage, curation, or comparison procedure.
+
+Ochi uses the frozen source definitions:
+
+  TP53_MUT
+  TP53_WT
+
+Beat AML uses the frozen source definitions:
+
+  TP53_MUT
+  TP53_WT
+
+TCGA-LAML uses:
+
+  TP53_MUT
+  TP53_WT
+
+within a mutation-covered population.
+
+Leucegene uses:
+
+  TP53_CURATED_MUTATION_PRESENT
+
+versus:
+
+  NO_CURATED_TP53_MUTATION_REPORTED_IN_PORTAL.
+
+The latter comparison category must not be silently converted to TP53_WT.
+
+Cross-cohort interpretation therefore concerns concordance of the
+TP53-associated ALDH1A1 RNA direction under each resource's explicitly stated
+classification framework.
+
+
+9. EXPRESSION-SCALE NON-EQUIVALENCE
+
+Ochi, Beat AML, TCGA-LAML, and Leucegene do not contribute one shared raw
+expression scale.
+
+Therefore:
+
+  - source-specific raw coefficients are retained in their original context;
+
+  - raw numerical effect sizes are not pooled;
+
+  - a larger raw coefficient in one dataset is not interpreted as a larger
+    biological effect than a smaller coefficient in another dataset;
+
+  - cross-resource inference emphasizes direction, statistical evidence,
+    within-dataset effect characterization, and robustness.
+
+Leucegene's ratio-scale quantity is derived within its prespecified
+log2(TPM+1) analysis and is not used to retroactively transform the other
+resource-specific effects.
+
+
+10. PROSPECTIVE STATUS AND RESULT-DEPENDENT DECISION CONTROL
+
+The evidence chain contains both discovery and validation.
+
+The originating subgroup observation was discovery-generating.
+
+The full-Ochi evaluation subsequently tested generalization beyond that
+originating setting.
+
+Beat AML and TCGA-LAML tested a positive ALDH1A1 direction specified before
+their respective ALDH1A1 outcomes were inspected.
+
+Leucegene was independently prospectively contracted after the earlier
+three-resource evidence record existed.
+
+The Leucegene population, representation, endpoint, direction, primary
+inference, robustness analyses, and interpretation categories were frozen
+before ALDH1A1 expression was opened.
+
+No negative or weaker outcome in a validation resource is redefined after
+observation to preserve apparent concordance.
+
+The TCGA-LAML leave-one-out limitation is retained explicitly for this reason.
+
+
+11. ROBUSTNESS ANALYSES
+
+Robustness analyses were used to assess whether the observed association was
+driven by individual samples or was unstable under omission.
+
+They do not convert observational association into causal evidence.
+
+Ochi showed complete positive leave-one-specimen-out direction and
+positive-CI persistence.
+
+Beat AML showed complete leave-one-patient-out directional and inferential
+persistence.
+
+TCGA-LAML retained positive direction under every patient omission and every
+TP53-mutant omission, but did not show complete positive-CI persistence.
+
+Leucegene retained positive direction and one-sided P < 0.05 in all
+55 leave-one-positive-out analyses.
+
+The differences in robustness procedures reflect the frozen analysis designs
+of the respective resources and should not be treated as identical statistical
+experiments.
+
+
+12. ARID1A BOUNDARY
+
+ARID1A belongs to the discovery history but is not part of the final general
+mechanistic claim.
+
+The originating subgroup observations included:
+
+  ARID1A RNA lower;
+  ALDH1A1 RNA higher.
+
+Full-population Ochi validation separated these observations:
+
+  ARID1A-low did not generalize;
+  ALDH1A1-high generalized strongly.
+
+The present record therefore does not claim:
+
+  TP53 alteration -> reduced ARID1A -> increased ALDH1A1
+
+as a general AML pathway.
+
+No mediation, promoter occupancy, direct transcriptional relationship, or
+causal ARID1A mechanism is established here.
+
+
+13. ASSOCIATION VERSUS CAUSATION
+
+The central finding is an association.
+
+Repeated observation across independent resources makes a cohort-specific
+artifact or isolated subgroup phenomenon less plausible.
+
+It does not, however, determine why the association exists.
+
+This record does not establish:
+
+  - direct TP53 transcriptional control of ALDH1A1;
+  - TP53 mutation as the sole or root cause of ALDH1A1 elevation;
+  - a defined intermediate regulatory pathway;
+  - ARID1A mediation;
+  - that ALDH1A1 RNA causes an AML phenotype;
+  - that RNA abundance quantitatively predicts ALDH1A1 protein;
+  - that RNA abundance quantitatively predicts ALDH1A1 enzymatic activity.
+
+Causal statements require evidence beyond these observational transcriptomic
+comparisons.
+
+
+14. CELL COMPOSITION VERSUS CELL STATE
+
+The four-cohort result is principally derived from bulk RNA evidence.
+
+Bulk RNA measurements can reflect multiple biological levels, including:
+
+  - expression changes within malignant cells;
+  - differentiation state;
+  - malignant subpopulation composition;
+  - non-malignant cellular composition;
+  - and combinations of these factors.
+
+The current record does not resolve these alternatives.
+
+The distinction between cell composition and cell-intrinsic state is therefore
+a major next scientific question.
+
+Single-cell and appropriately controlled mechanistic studies can address this
+question, but their future results must not be retroactively assumed by the
+present bulk-RNA evidence.
+
+
+15. PROTEIN AND FUNCTIONAL BOUNDARY
+
+This record concerns ALDH1A1 RNA expression.
+
+No inference is made that the observed RNA differences necessarily produce:
+
+  - proportional differences in ALDH1A1 protein abundance;
+  - proportional differences in ALDH1A1 catalytic activity;
+  - a specific retinoid-metabolic phenotype;
+  - a specific oxidative-stress phenotype;
+  - drug resistance;
+  - or clinical outcome differences.
+
+These possibilities require independent measurement and testing.
+
+
+16. CLINICAL BOUNDARY
+
+The analyses are research analyses of AML datasets and resources.
+
+They do not establish:
+
+  - a clinical diagnostic test;
+  - a prognostic classifier;
+  - a predictive biomarker;
+  - treatment selection criteria;
+  - or clinical utility.
+
+No patient-level treatment recommendation follows from this record.
+
+
+17. MULTIPLE TESTING AND HYPOTHESIS SCOPE
+
+The resources were not subjected here to an unrestricted genome-wide search
+followed by selection of the most favorable replicated gene.
+
+The evidence lineage documents how ALDH1A1 became the focused hypothesis and
+how the external validation direction was subsequently frozen.
+
+The Ochi full-population analysis preserved its source-defined multiplicity
+handling.
+
+Beat AML and TCGA-LAML tested the previously specified ALDH1A1 direction under
+their frozen validation designs.
+
+Leucegene tested the previously established single ALDH1A1 direction under a
+separately frozen execution specification.
+
+No genome-wide correlation screen is introduced into the v2 evidence record
+to optimize the reported result.
+
+
+18. SAMPLE INDEPENDENCE AND RESOURCE OVERLAP
+
+This record treats the four resources as distinct evidence settings.
+
+The present four-cohort evidence ledger does not itself establish a formal
+cross-resource patient-identity audit proving that no individual could appear
+in more than one underlying resource.
+
+Accordingly, "independent resources" refers to separately analyzed data
+resources and validation settings, not to a newly demonstrated cryptographic
+proof of patient-level non-overlap across all four resources.
+
+No cross-dataset pooled analysis depends on such an assumption.
+
+
+19. REPRODUCIBILITY AND PROVENANCE
+
+The v2 evidence layer is source-bound.
+
+The authoritative evidence ledger is:
+
+  FOUR_COHORT_EVIDENCE_TABLE_v2.1.1.tsv
+
+SHA256:
+
+  2EDD9B9CE389387B9AF4CE54AD049DF54D9B8336E931B41FC323B899FDC411A8
+
+Provenance:
+
+  FOUR_COHORT_EVIDENCE_PROVENANCE_v2.1.1.tsv
+
+SHA256:
+
+  89795D06CE5699BBD1120CCDF5665C4DC7C4765C2353F4325B824F0DC99D3C81
+
+QC:
+
+  FOUR_COHORT_EVIDENCE_QC_v2.1.1.tsv
+
+SHA256:
+
+  F754164166C77D79301F7AE974385BDEDFFD82A819C2091A0B4CB939B8FFD595
+
+The semantic build records:
+
+  SemanticAnchorsVerified = YES
+  StatisticsReconstructed = NO
+  ExpressionMatricesOpened = NO
+  CrossDatasetRawEffectPooling = NO
+
+Earlier builder and draft-ledger attempts are retained as provenance rather
+than silently replaced.
+
+
+20. INTERPRETIVE STRENGTH
+
+The limitations above should not be mistaken for evidence that the central
+association is weak.
+
+The strength of the result arises from convergence across distinct AML
+resources and from the chronological validation structure:
+
+  - the initial setting generated the focused observation;
+  - ALDH1A1 survived full-population generalization where the companion
+    ARID1A-low observation did not;
+  - Beat AML prospectively reproduced the prespecified direction with strong
+    inferential and leave-one-out support;
+  - TCGA-LAML independently reproduced the prespecified direction and primary
+    inference while contributing a transparently retained robustness
+    limitation;
+  - Leucegene provided a further prospectively contracted validation with
+    concordant parametric and rank-based inference and complete
+    leave-one-positive-out directional and inferential persistence.
+
+The appropriate scientific conclusion is therefore neither that mechanism has
+been proven nor that the observation remains merely exploratory.
+
+The defensible conclusion is:
+
+  TP53 mutation status is reproducibly associated with higher ALDH1A1 RNA
+  expression across the four evaluated AML resources.
+
+The biological origin and causal mechanism of that association remain open
+questions.
+
+
+21. RELEASE PROVENANCE
+
+Previous Zenodo version:
+
+  DOI 10.5281/zenodo.25129090
+
+Reserved Zenodo v2 DOI:
+
+  DOI 10.5281/zenodo.25148922
+
+Governing release contract:
+
+  TP53_ALDH1A1_AML_FourCohort_Release_v2.0_Contract.txt
+
+SHA256:
+
+  D6FE0FB902E8FF47FC256EDB54B2990B90A06E8DE3FDB4116FDF5ABD0617E72B
+
+Frozen scientific summary:
+
+  SCIENTIFIC_SUMMARY_v2.0.txt
+
+SHA256:
+
+  840BC5F7ACCF643319F0DFEC4B76BE5EE7CA6277E4A298FF7A0FF15633E3391C
+
+Frozen discovery and validation lineage:
+
+  DISCOVERY_AND_VALIDATION_LINEAGE_v2.0.txt
+
+SHA256:
+
+  FC7344F3120B56CB68B472255862405F730BCD8586668CA921AA561F2D6D6089
+
+
+END OF METHODS AND LIMITATIONS v2.0

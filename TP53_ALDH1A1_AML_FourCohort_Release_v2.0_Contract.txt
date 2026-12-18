@@ -1,0 +1,269 @@
+TP53-ALDH1A1 AML FOUR-COHORT RELEASE v2.0 CONTRACT
+
+STATUS
+Prospective release-governance contract. This contract governs construction, verification, metadata, packaging, and publication of version 2.0 of the Zenodo record lineage. It is not a substitute for the cohort-specific analysis contracts, executables, or machine-readable results.
+
+1. RECORD LINEAGE AND DOI BOUNDARY
+
+Previous published version:
+DOI: 10.5281/zenodo.25129090
+Zenodo record: 25129090
+
+Reserved version 2 DOI supplied by the record owner:
+DOI: 10.5281/zenodo.25148922
+
+Version 2.0 MUST be created and published as a new version in the existing Zenodo record lineage, not as an unrelated scientific record. The previous published version and its files MUST remain unchanged. Version 2.0 MUST preserve explicit provenance to the previous version.
+
+2. AUTHORITATIVE TITLE
+
+The principal title of version 2.0 is frozen as:
+
+TP53 mutation associates with high ALDH1A1 RNA expression in acute myeloid leukemia
+
+The title is intentionally finding-oriented and does not assert causation.
+
+3. CORE SCIENTIFIC CLAIM
+
+The principal claim permitted by this release is:
+
+Across four independent AML resources, TP53 mutation/status is reproducibly associated with higher ALDH1A1 RNA expression.
+
+The four resources are:
+1. eCHROMA/Ochi
+2. Beat AML
+3. TCGA-LAML
+4. Leucegene / GSE232129
+
+The release MAY describe the cross-cohort observation as a robust or reproducible TP53-associated ALDH1A1-high RNA phenotype in AML, provided the association/causation boundary below is stated prominently.
+
+4. DISCOVERY AND VALIDATION LINEAGE
+
+The scientific narrative MUST preserve the actual sequence of evidence:
+
+A. Previous cancer-biology knowledge and DRA, a lightweight gene-expression assessment framework used for hypothesis generation, drew attention to reduced ARID1A expression among TP53-mutation-carrying samples in one particular eCHROMA/Ochi subgroup.
+
+B. That observation motivated a focused assessment of ALDH1A1, a biologically constrained candidate related to the ARID1A hypothesis.
+
+C. The ARID1A-low association did not generalize across the broader eligible Ochi AML population.
+
+D. The ALDH1A1-high association did generalize beyond the originating subgroup across the broader eligible Ochi population.
+
+E. The ALDH1A1 association was subsequently reproduced in Beat AML and TCGA-LAML using the previously frozen validation workflows.
+
+F. A fourth validation was performed in Leucegene only after prospective freezing of population, TP53 grouping, expression representation, endpoint, direction, statistical analysis, robustness analysis, and interpretation categories.
+
+The failed generalization of ARID1A MUST NOT be hidden. It is part of the evidentiary lineage and demonstrates that the workflow did not simply propagate every initial subgroup signal.
+
+5. LEUCEGENE-SPECIFIC TERMINOLOGY
+
+For Leucegene, the exact frozen comparison is:
+
+Positive group:
+TP53_CURATED_MUTATION_PRESENT
+n = 55
+
+Comparison group:
+NO_CURATED_TP53_MUTATION_REPORTED_IN_PORTAL
+n = 397
+
+The 397-sample comparison group MUST NOT be relabeled as genomically confirmed TP53_WT.
+
+The deterministic Leucegene linkage was established as:
+original portal GSM -> official Leucegene sample_id -> GSE232129 re-analysis GSM
+with 55/55 successful mappings and no fuzzy matching.
+
+6. LEUCEGENE VALIDATION RESULT
+
+The sealed Leucegene result MAY be reported as follows:
+
+Cohort: GSE232129
+Positive n: 55
+Comparison n: 397
+Expression representation: RSEM unstranded TPM
+Primary transformed outcome: log2(TPM + 1)
+Delta mean, positive minus comparison: +1.140259 log2 units
+Ratio-scale equivalent: approximately 2.204206-fold
+One-sided Welch p: 0.0001919304
+Two-sided Welch p: 0.0003838608
+One-sided Wilcoxon p: 5.770749e-05
+Leave-one-positive-out direction: 55/55 positive
+Leave-one-positive-out significance: 55/55 significant
+Frozen interpretation: SUPPORTIVE
+
+The release MUST distinguish this exact Leucegene grouping from datasets in which TP53-mutant and TP53-wild-type classifications were established under different cohort-specific rules.
+
+7. CLAIM BOUNDARIES
+
+This release establishes association and cross-cohort reproducibility at the RNA-expression level.
+
+It MUST NOT claim that:
+- TP53 mutation directly causes ALDH1A1 upregulation;
+- ARID1A is proven to mediate the TP53-ALDH1A1 association;
+- a TP53-ARID1A-ALDH1A1 causal pathway has been demonstrated;
+- ALDH1A1 protein abundance, enzymatic activity, metabolic flux, treatment response, or clinical outcome follows directly from the RNA association;
+- the bulk-RNA signal has already been resolved into malignant-cell-intrinsic state versus cellular composition/differentiation-state effects.
+
+The remaining cell composition versus cell state distinction SHOULD be identified as a major next mechanistic question.
+
+8. STRENGTH OF EVIDENCE
+
+The release MUST NOT understate the following strengths:
+- recurrence of the same directional ALDH1A1 association across four distinct AML resources;
+- generalization beyond the originating eCHROMA/Ochi subgroup;
+- independent external validation in Beat AML and TCGA-LAML;
+- fully prospective Leucegene validation after pre-disclosure freezing of the analysis;
+- complete Leucegene 452-sample expression linkage;
+- 55/55 TP53-positive Leucegene mapping;
+- concordant Welch and Wilcoxon Leucegene inference;
+- 55/55 positive and significant leave-one-positive-out Leucegene sensitivity results;
+- failure of ARID1A to generalize while ALDH1A1 did generalize.
+
+The release MAY state that these features substantially strengthen confidence that the ALDH1A1 association is not a peculiarity of a single subgroup or one cohort, while still respecting the observational nature of the evidence.
+
+9. DRA POSITIONING
+
+DRA MUST receive explicit credit in the discovery lineage as a lightweight gene-expression assessment/hypothesis-generation framework that helped identify the initial subgroup lead.
+
+DRA MUST NOT be presented as having independently proven causation or mechanism.
+
+The principal title MUST remain centered on the biological finding, not the tool.
+
+10. REQUIRED VERSION 2.0 CONTENT
+
+The final v2.0 release package MUST contain, at minimum:
+
+- README_v2.0.txt
+- SCIENTIFIC_SUMMARY_v2.0.txt
+- FOUR_COHORT_EVIDENCE_TABLE_v2.0.tsv
+- METHODS_AND_LIMITATIONS_v2.0.txt
+- DISCOVERY_AND_VALIDATION_LINEAGE_v2.0.txt
+- VERSION_AND_DOI_PROVENANCE_v2.0.txt
+- CITATION.cff
+- LICENSE.txt or an explicit reference to the inherited/applicable license
+- cohort-specific provenance sufficient to trace the eCHROMA/Ochi, Beat AML, TCGA-LAML, and Leucegene results
+- Leucegene prospective validation contract
+- Leucegene execution specification
+- Leucegene frozen TP53 mapping artifacts
+- Leucegene expression-inventory/schema audit artifacts
+- exact Leucegene analysis executor
+- machine-readable Leucegene results
+- SHA256SUMS_v2.0.txt
+
+Previously validated artifacts from version 1 MAY be incorporated by reference or included unchanged when useful, but MUST NOT be silently modified.
+
+11. FOUR-COHORT EVIDENCE TABLE
+
+FOUR_COHORT_EVIDENCE_TABLE_v2.0.tsv MUST include one row per cohort/resource and fields sufficient to distinguish:
+- resource/cohort name;
+- analysis role: discovery/generalization/external validation;
+- eligible population;
+- TP53 classification rule;
+- positive-group n;
+- comparison-group n;
+- RNA expression representation;
+- primary ALDH1A1 effect direction;
+- effect estimate where validly comparable/available;
+- primary statistical evidence where available;
+- prospective versus exploratory status;
+- principal cohort-specific limitation;
+- provenance artifact or manifest identity.
+
+No statistic may be invented merely to make the cohorts appear symmetrical.
+
+12. README AND SCIENTIFIC SUMMARY
+
+The first paragraph of README_v2.0.txt MUST state the cross-cohort ALDH1A1 finding clearly rather than burying it behind workflow description.
+
+The scientific summary MUST distinguish:
+- what was discovered;
+- what generalized;
+- what failed to generalize;
+- what was independently validated;
+- what remains mechanistically unresolved.
+
+13. AUTHORSHIP AND SCHOLARLY IDENTITY
+
+Creator metadata for Spiros Vlahopoulos MUST use:
+
+Name: Spiros Vlahopoulos
+ORCID: 0000-0001-6245-3863
+Affiliation: A' Department of Pediatrics, University Research Institute of Maternal and Child Health and Precision Medicine, National and Kapodistrian University of Athens, Thivon & Livadias 8 Str., Athens, 11527, Greece.
+
+Additional creators/contributors MUST be added only according to their actual contribution and with accurate metadata. Authorship/contributorship MUST NOT be inferred from acknowledgements or collaboration alone.
+
+14. ZENODO METADATA
+
+Version: 2.0
+Principal title: TP53 mutation associates with high ALDH1A1 RNA expression in acute myeloid leukemia
+Previous version DOI: 10.5281/zenodo.25129090
+Reserved version DOI: 10.5281/zenodo.25148922
+
+The description MUST include both the strength and the causal limitation of the result.
+
+Keywords SHOULD prioritize the biological finding and disease context, including terms such as TP53, ALDH1A1, acute myeloid leukemia, AML, RNA expression, transcriptomics, and cross-cohort validation, where supported by the final record.
+
+15. VERSION RELATIONSHIP
+
+The v2.0 record MUST remain linked as a new version of the existing Zenodo record lineage. The release documentation MUST identify 10.5281/zenodo.25129090 as the prior version and 10.5281/zenodo.25148922 as the version 2.0 DOI.
+
+16. FILE IMMUTABILITY AND PROVENANCE
+
+Every finalized release artifact MUST be generated into a clean build namespace.
+
+No failed, temporary, exploratory, interrupted, cache, partial-download, or superseded artifact may enter the release package unless deliberately included in a clearly labeled provenance section.
+
+Every file in the final package MUST appear exactly once in the final SHA-256 manifest.
+
+The final package/archive itself MUST receive a SHA-256 identity after creation.
+
+17. CLEAN-BUILD RULE
+
+The v2.0 release directory and final archive output path MUST NOT pre-exist when the authoritative build begins.
+
+If either exists, the build MUST stop. Existing artifacts MUST be preserved or deliberately versioned; they MUST NOT be overwritten implicitly.
+
+18. VALIDATION GATES BEFORE PUBLICATION
+
+Publication is NOT authorized until all of the following pass:
+
+A. Release-contract SHA-256 identity gate.
+B. Required-file inventory gate.
+C. No-unexpected-file gate.
+D. Internal DOI/version consistency gate.
+E. Creator/ORCID/affiliation consistency gate.
+F. Four-cohort table schema and completeness gate.
+G. Leucegene cohort-terminology gate preventing erroneous TP53_WT relabeling.
+H. Mechanistic-overclaim gate.
+I. Exact executable/script identity gates for included analysis code.
+J. SHA256SUMS_v2.0.txt verification with zero mismatches.
+K. Final archive integrity/content-list gate.
+L. Final archive SHA-256 seal.
+
+19. PUBLICATION GATE
+
+Until all Section 18 gates pass:
+
+ZENODO_UPLOAD_READY = NO
+ZENODO_PUBLICATION_AUTHORIZED = NO
+
+Once all gates pass, the final sealed package may be uploaded to the new-version draft associated with the existing record lineage.
+
+Publication MUST occur only after a final human review of the Zenodo title, creators, description, version, DOI, license, keywords/subjects, related identifiers/version relationship, and uploaded file inventory.
+
+20. INTERPRETATION POLICY
+
+A strong title does not relax evidentiary discipline.
+
+The release SHOULD communicate firmly that TP53 mutation/status associates reproducibly with high ALDH1A1 RNA expression across four AML resources.
+
+The release MUST communicate equally clearly that the current evidence does not establish root cause or direct causation.
+
+These statements are complementary, not contradictory: reproducibility of an association and proof of its mechanism are different scientific questions.
+
+21. SCOPE AFTER RELEASE
+
+No new mechanistic result discovered after this contract is frozen may be retroactively inserted into v2.0 without explicit versioned amendment or a subsequent release decision.
+
+The next scientific phase may address malignant-cell identity/composition versus cell state, causal regulation, protein/activity validation, or other mechanistic questions, but those questions are outside the evidentiary claims fixed by this v2.0 four-cohort release.
+
+END OF TP53-ALDH1A1 AML FOUR-COHORT RELEASE v2.0 CONTRACT

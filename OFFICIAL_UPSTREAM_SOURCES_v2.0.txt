@@ -1,0 +1,127 @@
+OFFICIAL UPSTREAM SOURCES v2.0
+
+Purpose
+=======
+
+This file provides concise, verified pointers to genuine upstream study and repository sources for the four AML resources used in this release. It is intended to improve reproducibility without redistributing upstream expression matrices, raw sequencing data, patient-level data, or other source datasets.
+
+Users should follow the official repository or study pages below for current access conditions, accession details, and source-data documentation. Access conditions can differ by data type within the same study.
+
+
+1. OCHI / eCHROMA
+=================
+
+Study:
+Ochi et al., "Chromatin landscape and epigenetic heterogeneity of acute myeloid leukaemia"
+Nature (2026)
+DOI: https://doi.org/10.1038/s41586-026-10703-4
+Publisher page: https://www.nature.com/articles/s41586-026-10703-4
+
+Official authors' processed-data deposit:
+Zenodo record: https://zenodo.org/records/22074376
+DOI: https://doi.org/10.5281/zenodo.22074376
+
+Verified access note:
+The Zenodo record is publicly visible, but its files are restricted. The record describes processed RNA-seq and ATAC-seq resources, including sample-by-gene expression and sample-by-peak accessibility matrices, and identifies the license as CC BY-NC 4.0. It directs users to the original publication for raw sequencing repositories, accession numbers, and further details.
+
+What this v2 package redistributes:
+Secondary-analysis interpretation, validation-contract, and analytical-code artifacts explicitly listed in the public release inventory.
+
+What this v2 package does not redistribute:
+The upstream Ochi/eCHROMA RNA or ATAC matrices, raw sequencing data, or specimen-level source dataset.
+
+
+2. BEAT AML
+===========
+
+Official NCI Genomic Data Commons study/publication page:
+https://gdc.cancer.gov/about-data/publications/BEATAML1-0-COHORT-2022
+
+Official GDC project identifiers:
+BEATAML1.0-COHORT
+BEATAML1.0-CRENOLANIB
+
+Official study-linked processed-data resource:
+BeatAML2: https://biodev.github.io/BeatAML2/
+
+Verified access note:
+The NCI GDC page identifies Beat AML as a GDC resource and provides links to GDC data/manifests. The official resource distinguishes open- and controlled-access material. Public registry documentation identifies RNA-seq gene-expression quantification and a clinical supplement as open, while aligned sequencing reads and several mutation-related resources are controlled-access. BeatAML2 provides harmonized processed resources including normalized expression, sample-identifier mapping, clinical summary, and mutation calls, and directs users to the NCI GDC for raw sequencing access.
+
+What this v2 package redistributes:
+The project-authored Beat AML prospective-validation contract and result-manifest artifacts listed in the public release inventory.
+
+What this v2 package does not redistribute:
+Beat AML source expression matrices, raw sequencing data, controlled-access genomic files, or patient-level source dataset.
+
+
+3. TCGA-LAML
+============
+
+Official National Cancer Institute TCGA AML study page:
+https://www.cancer.gov/ccg/research/genome-sequencing/tcga/studied-cancers/acute-myeloid-leukemia-study
+
+Official NCI Genomic Data Commons publication/data page:
+https://gdc.cancer.gov/about-data/publications/laml_2012
+
+Project identifier:
+TCGA-LAML
+
+Primary publication:
+"Genomic and epigenomic landscapes of adult de novo acute myeloid leukemia"
+New England Journal of Medicine (2013)
+DOI: https://doi.org/10.1056/NEJMoa1301689
+
+Verified access note:
+The NCI GDC publication page provides both open-access and controlled-access manifests for TCGA-LAML. GDC case records explicitly label individual files as open or controlled, so users should determine access status at the file level through GDC rather than assuming one access class for the entire project.
+
+What this v2 package redistributes:
+The project-authored TCGA-LAML prospective-validation contract and result-manifest artifacts listed in the public release inventory.
+
+What this v2 package does not redistribute:
+TCGA-LAML source expression matrices, raw sequencing data, controlled-access genomic files, or patient-level source dataset.
+
+
+4. LEUCEGENE
+============
+
+Official NCBI Gene Expression Omnibus series:
+GSE232129
+https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE232129
+
+Official NCBI BioProject:
+PRJNA971105
+https://www.ncbi.nlm.nih.gov/bioproject/PRJNA971105
+
+Series title:
+"Leucegene: AML sequencing (part 1-6, GRCh38 reference)"
+
+Verified source note:
+NCBI GEO identifies GSE232129 as a Homo sapiens RNA-sequencing series with 452 samples and describes it as a re-analysis/re-quantification using an updated reference genome of samples from earlier Leucegene GEO series. NCBI BioProject PRJNA971105 links to GSE232129 and describes the project as transcriptome/gene-expression data from human leukemia.
+
+Access note:
+Use the official NCBI GEO/BioProject records for the current downloadable files, linked sequence repositories, and accession-level metadata. Public availability of a repository record should not be interpreted as permission to relicense upstream content under the license of this secondary-analysis release.
+
+What this v2 package redistributes:
+The project-authored Leucegene primary-result, human-readable-result, robustness-summary, integrity-seal, and analytical R implementation listed in the public release inventory.
+
+What this v2 package does not redistribute:
+The GSE232129 source expression files, raw sequencing reads, sample-level expression tables, or patient-level source dataset.
+
+
+5. REPRODUCIBILITY AND RIGHTS BOUNDARY
+======================================
+
+These upstream pointers are provided so users can return to the genuine study or repository record rather than relying on an unofficial mirror.
+
+The present release preserves a strict distinction between:
+
+  (a) upstream datasets and repository records, which remain governed by their original access and licensing terms; and
+
+  (b) the secondary-analysis artifacts distributed in this release, whose licensing is reviewed separately.
+
+No upstream source-data license is overridden or replaced by this release.
+
+Repository access conditions may change. Users should consult the linked official record at the time of access.
+
+
+END OF OFFICIAL UPSTREAM SOURCES v2.0

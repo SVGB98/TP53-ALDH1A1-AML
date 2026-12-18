@@ -1,0 +1,340 @@
+BEAT AML TP53-ALDH1A1 EXTERNAL VALIDATION CONTRACT v1.0
+Date: 12 December 2026
+Status: FROZEN BEFORE BEAT AML ALDH1A1 EXPRESSION VALUES ARE INSPECTED
+
+1. PURPOSE
+
+This analysis is an external validation of the previously sealed Ochi AML
+observation that ALDH1A1 RNA expression is higher in TP53-mutant than
+TP53-wild-type AML.
+
+No Beat AML ALDH1A1 expression value was inspected during construction,
+adjudication, audit, or freezing of the validation population.
+
+
+2. PRIMARY HYPOTHESIS
+
+Single prespecified primary endpoint:
+
+  ALDH1A1 total-gene normalized RNA expression
+
+Prespecified direction:
+
+  TP53_MUT minus TP53_WT > 0
+
+The primary external hypothesis is therefore:
+
+  ALDH1A1 expression is higher in TP53_MUT than TP53_WT Beat AML cases.
+
+This direction was established from the sealed Ochi result before Beat AML
+ALDH1A1 expression values were inspected.
+
+
+3. FROZEN BEAT AML POPULATION
+
+Population file:
+
+  E:\BEAT_AML_TP53_ALDH1A1\BeatAML_TP53_ALDH1A1_Validation_Population_v1.0.tsv
+
+Population SHA256:
+
+  7214A2767C5C212F771C3AAB561CEE5434EABD479DA4743DFEA6CFB65A76F49C
+
+Frozen population:
+
+  n = 409
+  TP53_MUT = 36
+  TP53_WT = 373
+
+Identity structure:
+
+  unique subjects = 409
+  unique RNA specimens = 409
+  unique DNA specimens = 409
+
+All 409 RNA specimens are present in the normalized-expression matrix.
+
+
+4. EXPRESSION-BLIND POPULATION DEFINITION
+
+The population was defined before ALDH1A1 expression was inspected.
+
+Required clinical criteria:
+
+  diagnosis at specimen acquisition =
+    ACUTE MYELOID LEUKAEMIA (AML) AND RELATED PRECURSOR NEOPLASMS
+
+  disease stage at specimen collection =
+    Initial Diagnosis
+
+  time of sample collection relative to inclusion =
+    0
+
+  analysisRnaSeq =
+    y
+
+  RNA specimen identifier present
+
+The resulting candidate baseline population contained:
+
+  428 rows
+  428 unique subjects
+  428 unique RNA specimens
+
+Nineteen cases without an evaluable DNA specimen and without a clinical TP53
+call were excluded as TP53-unresolved rather than classified as TP53_WT.
+
+
+5. TP53 CLASSIFICATION
+
+TP53_MUT:
+
+  A case is classified TP53_MUT if either:
+
+  A. the manually reviewed clinical TP53 field is nonblank; or
+  B. a TP53 variant is present for the corresponding DNA specimen in the
+     released Beat AML WES mutation table.
+
+Frozen TP53_MUT count:
+
+  36
+
+Of these:
+
+  WES-supported TP53_MUT = 34
+  clinical-review-only TP53_MUT = 2
+
+TP53_WT:
+
+  A case is classified TP53_WT only if:
+
+  A. a DNA specimen is present;
+  B. analysisExomeSeq = y;
+  C. the manually reviewed clinical TP53 field is blank; and
+  D. no TP53 variant is present for that DNA specimen in the released WES
+     mutation table.
+
+Frozen TP53_WT count:
+
+  373
+
+Every frozen TP53_MUT and TP53_WT case has:
+
+  analysisExomeSeq = y
+  rna_include_in_analysis = yes
+  dna_include_in_analysis = yes
+
+
+6. SOURCE IDENTITIES
+
+Beat AML sample mapping:
+
+  beataml_waves1to4_sample_mapping.xlsx
+
+SHA256:
+
+  5581140CEDD3348EC78BED878C27AA12C9538A5FAB115324B91CA56AA138F0FC
+
+
+Beat AML clinical summary:
+
+  beataml_wv1to4_clinical.xlsx
+
+SHA256:
+
+  BC692F647F93945E1CF883271AF5501BF75C8AF3E681676241093C198ED167AD
+
+
+Beat AML WES mutation table:
+
+  beataml_wes_wv1to4_mutations_dbgap.txt
+
+SHA256:
+
+  5A5A5EB8F492B1385AEBE85C490B9333F65590F09391A7C1951B04DD1DBA1680
+
+
+Beat AML normalized-expression matrix:
+
+  beataml_waves1to4_norm_exp_dbgap.txt
+
+SHA256:
+
+  D5745B9DBF46DBA866A3C7370BB0BA73B363ECDD21E01CC1D916B4E3021E6F87
+
+
+7. SOURCE-METADATA INTERPRETATION
+
+The Beat AML clinical data dictionary defines the TP53 field as:
+
+  Manual review of TP53 variant results from clinical testing and WES
+
+Blank clinical TP53 values were not automatically treated as TP53_WT.
+
+A blank clinical TP53 value contributed to TP53_WT classification only when
+the corresponding case had an evaluable DNA specimen, analysisExomeSeq = y,
+and no TP53 variant in the released WES mutation table.
+
+
+8. PRIMARY ANALYSIS
+
+Primary model:
+
+  ALDH1A1 ~ TP53_status
+
+Reference:
+
+  TP53_WT
+
+Primary effect:
+
+  TP53_MUT minus TP53_WT
+
+Covariance estimator:
+
+  HC3
+
+Report:
+
+  n
+  TP53_MUT
+  TP53_WT
+  mean_MUT
+  mean_WT
+  median_MUT
+  median_WT
+  raw mean difference
+  raw median difference
+  adjusted TP53 effect
+  HC3 standard error
+  95% confidence interval
+  two-sided p-value
+  prespecified positive-direction one-sided p-value
+  Hedges g
+  rank-biserial effect size
+
+The primary inferential direction was frozen as positive before ALDH1A1
+expression was inspected.
+
+
+9. MULTIPLICITY
+
+There is exactly one frozen primary endpoint:
+
+  ALDH1A1
+
+No multiplicity correction is required for this single primary test.
+
+No additional gene may be added to the primary validation family after
+ALDH1A1 values are opened.
+
+
+10. ROBUSTNESS
+
+Perform exact leave-one-patient-out analysis across all 409 frozen cases.
+
+Report:
+
+  number of iterations
+  minimum omitted-case TP53 effect estimate
+  maximum omitted-case TP53 effect estimate
+  whether every estimate remains positive
+  whether any 95% confidence interval excludes zero positively
+  whether every 95% confidence interval excludes zero positively
+
+All leave-one-out iterations must use the identical frozen model and population
+definition, differing only by the single omitted patient.
+
+
+11. INTERPRETATION
+
+A positive result supports external generalization of an association between
+TP53-mutant AML and higher ALDH1A1 RNA expression.
+
+A null or negative result must be retained and reported as a failure of
+external validation.
+
+A positive result does NOT establish:
+
+  direct TP53 transcriptional regulation of ALDH1A1;
+  causality;
+  mediation;
+  differentiation mechanism;
+  oxidative-stress or ferroptosis mechanism;
+  retinoid-metabolism mechanism;
+  treatment-induced regulation;
+  promoter or enhancer occupancy;
+  chromatin causality.
+
+
+12. ARID1A BOUNDARY
+
+ARID1A is not a primary or secondary endpoint in this Beat AML validation.
+
+ARID1A expression must not be opened by the primary validation executable.
+
+The subgroup-N ARID1A observation remains a context-specific exploratory
+finding and does not enlarge the Beat AML validation family.
+
+
+13. PROHIBITED ADAPTIVE ANALYSES
+
+Before interpretation of the sealed primary result, do not:
+
+  inspect genome-wide ALDH1A1 correlations;
+  screen transcription factors;
+  screen chromatin remodelers;
+  screen pathways or gene sets;
+  optimize ALDH1A1 cutoffs;
+  add covariates in response to the observed ALDH1A1 result;
+  perform unrestricted mediation analysis;
+  inspect ALDH1A1-specific chromatin;
+  inspect target-specific peaks or linked regions;
+  select mechanisms according to statistical significance.
+
+
+14. TARGET FIREWALL
+
+This contract authorizes ALDH1A1 only.
+
+It does not authorize analysis of:
+
+  ARID1A
+  BCL2
+  CXCL1
+  NFKBIA
+  expression ratios involving those genes
+  target-specific ATAC peaks
+  linked regulatory regions
+
+
+15. PRE-INTERPRETATION SEAL
+
+The implementation must write results to a new versioned output namespace.
+
+Before biological interpretation, it must:
+
+  verify the contract SHA256;
+  verify the frozen-population SHA256;
+  verify source-file SHA256 identities;
+  confirm exactly 409 frozen cases;
+  confirm 36 TP53_MUT and 373 TP53_WT;
+  confirm all 409 RNA IDs are present;
+  load only the ALDH1A1 expression row;
+  complete all 409 leave-one-patient-out iterations;
+  write input provenance;
+  write QC;
+  write an output SHA256 manifest;
+  write a pre-interpretation seal;
+  terminate without biological interpretation.
+
+
+16. STOP RULE
+
+No Beat AML ALDH1A1 value may be inspected until this contract has been
+written and SHA256 hash-locked.
+
+No additional gene or mechanism analysis is automatically authorized by any
+outcome of the ALDH1A1 validation.
+
+END OF CONTRACT v1.0

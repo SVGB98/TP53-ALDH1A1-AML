@@ -1,0 +1,18 @@
+TP53-ALDH1A1 LEUCEGENE ANALYSIS RESULT v1
+
+Interpretation: SUPPORTIVE
+Positive group: TP53_CURATED_MUTATION_PRESENT (n=55)
+Comparison group: NO_CURATED_TP53_MUTATION_REPORTED_IN_PORTAL (n=397)
+Comparison group called TP53_WT: NO
+Expression endpoint: ALDH1A1 RSEM-unstranded TPM
+Transformation: log2(TPM + 1)
+Delta_mean: 1.1402591158571878
+2^Delta_mean: 2.2042060835758872
+Welch one-sided p: 0.00019193038796395798
+Welch two-sided p: 0.00038386077592791597
+Welch two-sided 95% CI: [0.53253659643474527, 1.7479816352796302]
+Wilcoxon one-sided p: 5.7707485665717767e-05
+LOO positive-direction iterations: 55 / 55
+LOO one-sided p<0.05 iterations: 55 / 55
+
+END OF TP53-ALDH1A1 LEUCEGENE ANALYSIS RESULT v1

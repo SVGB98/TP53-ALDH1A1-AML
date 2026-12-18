@@ -1,0 +1,329 @@
+TCGA-LAML TP53-ALDH1A1 EXTERNAL VALIDATION RESULT MANIFEST v1.0
+Date: 12 December 2026
+Status: FROZEN POST-RESULT INTERPRETATION
+
+1. GOVERNING PROVENANCE
+
+Validation contract:
+  TCGA_LAML_TP53_ALDH1A1_External_Validation_Contract_v1.0.txt
+
+Validation contract SHA256:
+  6455B16197149D87D3AA3347A62344F5FA59097436D64AA8F15752BB4F78024A
+
+Frozen population:
+  TCGA_LAML_TP53_ALDH1A1_Validation_Population_v1.0.tsv
+
+Frozen population SHA256:
+  A38310E9B41DD220152E3A9BA6F8CA8ED5486767ACDC13EFFBC94E2E1ECA1588
+
+Executed implementation:
+  Run_TCGA_LAML_TP53_ALDH1A1_External_Validation_v1.0.0.R
+
+Implementation SHA256:
+  D2A016A2C6CF1F7AB316C65C196D12B5D00854CBB535BF2C098A58B99BAB41E4
+
+Output namespace:
+  TCGA_LAML_TP53_ALDH1A1_External_Validation_v1.0.0
+
+All manifested computational outputs were independently SHA256-verified
+before biological interpretation.
+
+
+2. FROZEN POPULATION
+
+n = 170
+TP53_MUT = 14
+TP53_WT = 156
+
+Unique patients = 170
+Unique samples = 170
+
+All 170 cases were:
+  mutation-covered;
+  RNA-seq V2-covered;
+  present in the RSEM matrix;
+  Primary samples;
+  Acute Myeloid Leukemia samples;
+  somatic-status Matched.
+
+TP53_MUT was defined before ALDH1A1 inspection.
+
+Sixteen TP53 variant records occurred across 14 TP53_MUT patients.
+
+All 16 TP53 records were:
+  Somatic;
+  Verified;
+  Valid;
+  WXS-derived.
+
+TP53_WT was assigned only within the mutation-covered population.
+
+
+3. SOURCE IDENTITIES
+
+Mutation source SHA256:
+  4BE9632521C38534CEB7D7AC44743E77E6DBC3A50BC07548183A06BD030F1192
+
+Clinical-patient source SHA256:
+  5DB6DE0D0CD4C8CBA8CE7E2523D54D314A3DBEC6DC7C52AA14AB43C374CDAB79
+
+Clinical-sample source SHA256:
+  F3994DD7D7B345E458CBEB1246B120317665C8E7CC61542458A53966FD92C8D2
+
+RNA-seq V2 RSEM expression source SHA256:
+  3811155480DF8A73CEEF4AC86BAD311E395F679A7AECCDBCC55DF6BB0363694B
+
+RNA-seq V2 case-list SHA256:
+  362AC23253C20E333D784947065EED834EED3EBBB496A2BD47D6F5B1E787477B
+
+Mutation-covered case-list SHA256:
+  9A1402A2181953468AC55C7AB11E8E566E8D830002449B95C6409817A6D6D4F5
+
+
+4. PRESPECIFIED PRIMARY HYPOTHESIS
+
+Single primary endpoint:
+  ALDH1A1 total-gene RSEM RNA expression
+
+Frozen direction:
+  TP53_MUT minus TP53_WT > 0
+
+The positive direction was specified from the previously sealed Ochi and
+Beat AML results before any TCGA-LAML ALDH1A1 expression value was inspected.
+
+Model:
+  ALDH1A1 ~ TP53_status
+
+Reference:
+  TP53_WT
+
+Covariance:
+  HC3
+
+There was one frozen primary endpoint; no multiplicity correction was required.
+
+
+5. PRIMARY TCGA-LAML RESULT
+
+Feature:
+  ALDH1A1
+
+n:
+  170
+
+TP53_MUT:
+  14
+
+TP53_WT:
+  156
+
+Mean expression:
+  TP53_MUT = 1690.6258
+  TP53_WT = 218.732080128205
+
+Median expression:
+  TP53_MUT = 593.33065
+  TP53_WT = 38.13485
+
+Raw mean difference:
+  +1471.89371987179
+
+Raw median difference:
+  +555.1958
+
+Hedges g:
+  +1.67688866223122
+
+Rank-biserial effect:
+  +0.663919413919414
+
+Primary TP53_MUT-minus-TP53_WT estimate:
+  +1471.8937198718
+
+HC3 standard error:
+  701.526639764357
+
+95% confidence interval:
+  [96.9267717382522, 2846.86066800534]
+
+z:
+  2.09812947426516
+
+Two-sided p:
+  0.0358937095240877
+
+Prespecified positive-direction one-sided p:
+  0.0179468547620438
+
+Design columns:
+  2
+
+Design rank:
+  2
+
+
+6. FULL LEAVE-ONE-PATIENT-OUT ROBUSTNESS
+
+Iterations:
+  170
+
+Minimum effect estimate:
+  +896.065812179484
+
+Maximum effect estimate:
+  +1601.69688141025
+
+Every estimate positive:
+  TRUE
+
+Any leave-one-out 95% CI excludes zero positively:
+  TRUE
+
+Every leave-one-out 95% CI excludes zero positively:
+  FALSE
+
+
+7. LEAVE-ONE-TP53-MUTANT-OUT ROBUSTNESS
+
+Iterations:
+  14
+
+Minimum effect estimate:
+  +896.065812179484
+
+Maximum effect estimate:
+  +1601.69688141025
+
+Minimum lower 95% confidence bound:
+  -159.184891925238
+
+Maximum upper 95% confidence bound:
+  +3063.09571707904
+
+Every estimate positive:
+  TRUE
+
+Every 95% CI excludes zero positively:
+  FALSE
+
+
+8. FROZEN INTERPRETATION
+
+The prespecified TCGA-LAML directional validation hypothesis was supported.
+
+ALDH1A1 expression was higher in TP53-mutant than TP53-wild-type TCGA-LAML
+cases.
+
+The primary HC3 confidence interval excluded zero in the prespecified positive
+direction.
+
+The standardized and rank-based effect estimates indicated substantial
+within-dataset separation.
+
+The positive effect direction survived:
+  every one of the 170 leave-one-patient-out analyses; and
+  every one of the 14 leave-one-TP53-mutant-out analyses.
+
+However, inferential robustness was not complete.
+
+Some leave-one-out confidence intervals crossed zero, including within the
+prespecified leave-one-TP53-mutant-out analysis.
+
+Therefore the TCGA-LAML result is classified as:
+
+  POSITIVE DIRECTIONAL EXTERNAL VALIDATION WITH LIMITED
+  LEAVE-ONE-OUT CI ROBUSTNESS.
+
+It must not be described as having the same inferential stability as the
+previous Beat AML validation.
+
+
+9. CROSS-COHORT INTERPRETATION
+
+The direction ALDH1A1-high in TP53-mutant AML is concordant across:
+
+  full Ochi AML;
+  Beat AML;
+  TCGA-LAML.
+
+Ochi and Beat AML showed strong positive associations with complete
+leave-one-out positive-CI persistence.
+
+TCGA-LAML independently showed:
+  the same prespecified positive direction;
+  substantial standardized and rank-based effects;
+  a positive primary 95% confidence interval;
+  and positive effects after every patient and every TP53-mutant omission.
+
+TCGA-LAML did not show complete leave-one-out confidence-interval persistence.
+
+The combined evidence supports the interpretation that higher ALDH1A1 RNA is
+a reproducible TP53-mutant-associated AML phenotype across these three
+evaluated populations.
+
+This statement is associative, not causal.
+
+
+10. SCALE COMPARABILITY BOUNDARY
+
+The TCGA-LAML analysis used RSEM-scale expression.
+
+Raw TCGA expression values and the raw TCGA effect estimate must not be
+numerically equated with Ochi or Beat AML expression coefficients without
+independent evidence that their measurement scales are directly comparable.
+
+Cross-dataset comparison should therefore emphasize:
+  direction;
+  within-dataset standardized effect;
+  rank-based effect;
+  confidence intervals;
+  and robustness.
+
+
+11. SCIENTIFIC BOUNDARY
+
+This result does NOT establish:
+
+  direct TP53 transcriptional regulation of ALDH1A1;
+  causality;
+  mediation;
+  differentiation mechanism;
+  oxidative-stress or ferroptosis mechanism;
+  retinoid-metabolism mechanism;
+  treatment-induced regulation;
+  promoter or enhancer occupancy;
+  chromatin causality.
+
+The upstream mechanism remains unresolved.
+
+
+12. FIREWALL
+
+The TCGA-LAML validation loaded ALDH1A1 only.
+
+The validation did not inspect:
+  ARID1A;
+  BCL2;
+  CXCL1;
+  NFKBIA;
+  genome-wide ALDH1A1 correlations;
+  target-specific chromatin;
+  linked regulatory regions.
+
+Existing prior TCGA DRA-derived artifacts were not inputs to this primary
+ALDH1A1 validation.
+
+No additional TCGA gene or mechanism analysis is authorized by this manifest.
+
+
+13. NEXT SCIENTIFIC PHASE
+
+The cross-cohort validation stage has established concordant TP53-mutant /
+ALDH1A1-high association across Ochi, Beat AML, and TCGA-LAML.
+
+Further work should therefore move from additional unbounded discovery toward
+a separately prespecified mechanism-discrimination phase.
+
+No mechanistic hypothesis is selected by this manifest.
+
+END OF RESULT MANIFEST v1.0

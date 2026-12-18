@@ -1,0 +1,392 @@
+TP53 MUTATION ASSOCIATES WITH HIGH ALDH1A1 RNA EXPRESSION
+IN ACUTE MYELOID LEUKEMIA
+
+LICENSE AND THIRD-PARTY NOTICES v2.0
+
+
+1. PURPOSE
+
+This file defines the licensing and third-party-material boundaries of the
+TP53-ALDH1A1 AML Four-Cohort v2.0 public release.
+
+The release contains project-authored scientific documentation, aggregate
+analytical results, provenance and integrity records, and project-authored
+analysis/build code.
+
+The release does not redistribute the underlying third-party cohort expression
+matrices, mutation datasets, clinical datasets, or other source datasets from
+Ochi/eCHROMA, Beat AML, TCGA-LAML, or Leucegene.
+
+Those upstream resources remain subject to their original repository,
+access-control, attribution, and licensing conditions.
+
+Official upstream source pointers are provided in:
+
+  OFFICIAL_UPSTREAM_SOURCES_v2.0.txt
+
+
+2. PROJECT-AUTHORED DOCUMENTATION, RESULTS, AND PROVENANCE
+
+Except for software files identified separately in Section 3 and third-party
+material identified in Section 4, the project-authored textual, tabular,
+aggregate-result, provenance, QC, and integrity material in this release is
+licensed under:
+
+  Creative Commons Attribution 4.0 International
+  CC BY 4.0
+
+Canonical license:
+
+  https://creativecommons.org/licenses/by/4.0/
+
+Under CC BY 4.0, reuse is permitted subject to the license terms, including
+appropriate attribution, a link to the license, and indication of changes
+where applicable.
+
+Recommended attribution:
+
+  Spiros Vlahopoulos
+  TP53 mutation associates with high ALDH1A1 RNA expression
+  in acute myeloid leukemia
+  Version 2.0
+  DOI: 10.5281/zenodo.25148922
+  ORCID: 0000-0001-6245-3863
+
+The CC BY 4.0 designation applies only to material for which the project has
+authority to grant that license. It does not relicense third-party datasets,
+publications, repository content, identifiers, or other material merely
+referenced by the release.
+
+
+3. PROJECT-AUTHORED SOFTWARE
+
+The following project-authored software files are released under the MIT
+License:
+
+  cohort_evidence/OCHI/
+    Run_Full_Ochi_ARID1A_ALDH1A1_Validation_v1.0.0.R
+
+  cohort_evidence/LEUCEGENE/
+    Analyze_Leucegene_TP53_ALDH1A1_v1.0.1.R
+
+  evidence/builders/
+    Build_FOUR_COHORT_EVIDENCE_TABLE_v2.1.1.ps1
+
+These analytical/build implementations reference external inputs but do not
+redistribute the underlying cohort datasets.
+
+The MIT License permits use, copying, modification, distribution,
+sublicensing, and sale of copies of the software subject to preservation of
+the applicable copyright and permission notice.
+
+MIT License:
+
+Copyright (c) 2026 Spiros Vlahopoulos
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+4. THIRD-PARTY COHORT MATERIAL
+
+The scientific analyses represented in this release used upstream resources
+from:
+
+  - Ochi/eCHROMA;
+  - Beat AML;
+  - TCGA-LAML;
+  - Leucegene/GSE232129.
+
+The underlying datasets are not relicensed by this project.
+
+The license attached to this release must not be interpreted as granting any
+right in upstream third-party material beyond rights already granted by the
+relevant third-party rights holder, repository, applicable license, or law.
+
+Users seeking to reproduce the analyses should obtain upstream material from
+the official sources identified in:
+
+  OFFICIAL_UPSTREAM_SOURCES_v2.0.txt
+
+and comply with the corresponding repository and dataset requirements.
+
+
+5. OCHI/eCHROMA
+
+The release contains the following Ochi-related secondary-analysis artifacts:
+
+  cohort_evidence/OCHI/
+    Full_Ochi_ARID1A_ALDH1A1_Validation_Interpretation_v1.0.txt
+
+  cohort_evidence/OCHI/
+    Full-Ochi_ARID1A_ALDH1A1_Validation_Contract_v1.0.txt
+
+  cohort_evidence/OCHI/
+    Run_Full_Ochi_ARID1A_ALDH1A1_Validation_v1.0.0.R
+
+These files are secondary-analysis artifacts.
+
+The release does not include the underlying Ochi/eCHROMA RNA-expression
+matrix, ATAC-accessibility matrix, specimen-level joined data, or other
+underlying source matrices.
+
+The interpretation and validation contract are project-authored release
+materials and fall under the CC BY 4.0 designation in Section 2.
+
+The R implementation is project-authored software and falls under the MIT
+designation in Section 3.
+
+The underlying Ochi/eCHROMA material retains its original upstream access and
+licensing conditions.
+
+
+6. BEAT AML
+
+The release contains:
+
+  cohort_evidence/BEAT_AML/
+    BeatAML_TP53_ALDH1A1_External_Validation_Result_Manifest_v1.0.txt
+
+  cohort_evidence/BEAT_AML/
+    BeatAML_TP53_ALDH1A1_External_Validation_Contract_v1.0.txt
+
+These are project-authored secondary-analysis artifacts containing aggregate
+analytical results, prospective-analysis specifications, source identities,
+and provenance.
+
+They do not redistribute the frozen 409-row validation-population table, Beat
+AML normalized-expression matrix, WES mutation table, clinical dataset, or
+sample-level ALDH1A1 expression values.
+
+These two release artifacts fall under the CC BY 4.0 designation in
+Section 2.
+
+The underlying Beat AML resources remain governed by their official upstream
+terms.
+
+
+7. TCGA-LAML
+
+The release contains:
+
+  cohort_evidence/TCGA_LAML/
+    TCGA_LAML_TP53_ALDH1A1_External_Validation_Result_Manifest_v1.0.txt
+
+  cohort_evidence/TCGA_LAML/
+    TCGA_LAML_TP53_ALDH1A1_External_Validation_Contract_v1.0.txt
+
+These are project-authored secondary-analysis artifacts containing aggregate
+analytical results, prospective-analysis specifications, source identities,
+and provenance.
+
+They do not redistribute the frozen 170-row validation-population table,
+TCGA-LAML mutation dataset, clinical datasets, RSEM expression matrix, or
+sample-level ALDH1A1 expression values.
+
+These two release artifacts fall under the CC BY 4.0 designation in
+Section 2.
+
+Users must obtain TCGA/GDC source material through the official source and
+comply with the applicable open- or controlled-access requirements.
+
+
+8. LEUCEGENE/GSE232129
+
+The release contains:
+
+  cohort_evidence/LEUCEGENE/
+    Leucegene_ALDH1A1_PrimaryResult_v1.tsv
+
+  cohort_evidence/LEUCEGENE/
+    Leucegene_ALDH1A1_Result_v1.txt
+
+  cohort_evidence/LEUCEGENE/
+    Leucegene_ALDH1A1_RobustnessSummary_v1.tsv
+
+  cohort_evidence/LEUCEGENE/
+    SHA256SUMS_Leucegene_ALDH1A1_Analysis_v1.txt
+
+  cohort_evidence/LEUCEGENE/
+    Analyze_Leucegene_TP53_ALDH1A1_v1.0.1.R
+
+The primary result, human-readable result, robustness summary, and checksum
+manifest are project-generated aggregate analysis/provenance artifacts and
+fall under the CC BY 4.0 designation in Section 2.
+
+The R implementation is project-authored software and falls under the MIT
+designation in Section 3.
+
+The checksum manifest references additional generated analytical files for
+integrity/provenance purposes. Merely listing the filename and SHA-256 identity
+of a non-shipped artifact does not redistribute its contents.
+
+In particular, this public release does not include:
+
+  Leucegene_ALDH1A1_SampleLevel_v1.tsv
+
+  Leucegene_ALDH1A1_GroupSummaries_v1.tsv
+
+  Leucegene_ALDH1A1_LeaveOnePositiveOut_v1.tsv
+
+or the underlying 452 RSEM-unstranded expression files.
+
+The upstream Leucegene/GSE232129 data remain subject to the conditions of
+their official repository/source.
+
+
+9. WHAT THE RELEASE DOES NOT RELICENSE
+
+For avoidance of doubt, neither CC BY 4.0 nor MIT as used in this release
+relicenses:
+
+  - Ochi/eCHROMA source datasets;
+  - Beat AML source datasets;
+  - TCGA/GDC source datasets;
+  - Leucegene/GSE232129 source datasets;
+  - third-party publications;
+  - journal or repository content;
+  - third-party figures or tables;
+  - controlled-access human genomic data;
+  - restricted-access source data;
+  - third-party software or libraries merely referenced as dependencies.
+
+References, filenames, repository identifiers, accession identifiers, DOIs,
+SHA-256 hashes, and source descriptions are supplied for provenance and
+reproducibility and do not imply transfer of third-party ownership or
+licensing rights.
+
+
+10. PRIVACY AND SOURCE-DATA BOUNDARY
+
+The public release was intentionally constructed without the underlying
+patient-level or specimen-level source datasets.
+
+In particular, it does not ship:
+
+  - the underlying expression matrices;
+  - clinical datasets;
+  - mutation datasets;
+  - the frozen Beat AML patient/specimen-level validation population;
+  - the frozen TCGA-LAML patient/sample-level validation population;
+  - the Leucegene sample-level ALDH1A1 output table;
+  - complete patient/specimen-level leave-one-out output tables.
+
+The inclusion of aggregate counts, aggregate statistics, source-file hashes,
+or repository/accession identifiers does not imply redistribution of the
+corresponding source datasets.
+
+
+11. REPRODUCIBILITY
+
+For each of the four AML resources, users should consult:
+
+  OFFICIAL_UPSTREAM_SOURCES_v2.0.txt
+
+for verified official study/repository pointers and access information.
+
+This approach is intentional:
+
+  - the public package preserves the exact analytical and provenance record;
+  - official repositories remain the authoritative distribution points for
+    underlying third-party source material;
+  - source datasets remain under their original terms;
+  - users can independently obtain eligible upstream material from its
+    approved source.
+
+
+12. ATTRIBUTION
+
+For reuse of project-authored CC BY 4.0 material, please attribute:
+
+  Spiros Vlahopoulos
+  TP53 mutation associates with high ALDH1A1 RNA expression
+  in acute myeloid leukemia
+  Version 2.0
+  DOI: 10.5281/zenodo.25148922
+  ORCID: 0000-0001-6245-3863
+
+Where reuse depends on an underlying cohort resource, users should additionally
+cite and acknowledge that resource according to its official repository,
+publication, and licensing requirements.
+
+
+13. LICENSE SELECTION ON ZENODO
+
+If the Zenodo interface requires one record-level license, that selection
+should describe the project-authored non-software material only and must not
+be interpreted as relicensing third-party upstream datasets.
+
+Recommended record-level license:
+
+  Creative Commons Attribution 4.0 International
+  CC BY 4.0
+
+The MIT-licensed project software remains separately identified in this file.
+
+Third-party upstream materials remain separately governed as described above.
+
+
+14. RIGHTS REVIEW STATUS
+
+File-by-file licensing review was performed before authorization of final
+publication.
+
+The reviewed cohort-derived artifacts were assessed for:
+
+  - redistribution of upstream expression or mutation data;
+  - patient- or specimen-level source information;
+  - copied publication prose;
+  - copied figures or tables;
+  - embedded third-party source code;
+  - copyright or license notices;
+  - and project-authored analytical/provenance content.
+
+No shipped cohort-derived artifact was identified during that review as
+requiring exclusion from the publication candidate on these grounds.
+
+This licensing notice does not itself grant rights that the project does not
+hold.
+
+
+15. RELEASE BOUNDARY
+
+At the time this notice was drafted:
+
+  publication-candidate archive:
+    TP53_ALDH1A1_AML_FourCohort_Release_v2.0_PUBLICATION_CANDIDATE.zip
+
+  publication-candidate SHA256:
+    CF2E03D8C9C7873880A36A5187B446B10951C354006DD1688D0917FF02037790
+
+  publication-candidate files:
+    27
+
+  archive content identity:
+    EXACT against the frozen 27-file staging tree
+
+This license-and-notices document was created after that 27-file archive was
+sealed.
+
+It is therefore NOT part of that sealed 27-file archive unless a later
+allowlist revision explicitly authorizes it and a new archive is built and
+sealed.
+
+No user should insert this file manually into an already sealed archive.
+
+
+END OF LICENSE AND THIRD-PARTY NOTICES v2.0
