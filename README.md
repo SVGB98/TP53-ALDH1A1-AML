@@ -41,7 +41,15 @@ The investigation progressed through:
 
 The direction of association was concordant across all four resources.
 
+In Leucegene, the comparison group was defined as
+`NO_CURATED_TP53_MUTATION_REPORTED_IN_PORTAL`. This classification
+must not be interpreted as genomically confirmed TP53 wild type.
+
 Because cohort definitions, TP53 classification procedures, RNA-expression representations, and measurement scales differ, raw effect estimates are not directly interchangeable.
+
+In TCGA-LAML, the estimated association remained positive in all
+leave-one-out analyses, but complete positive-confidence-interval
+persistence was not achieved. This limitation is retained explicitly.
 
 ## Scientific Interpretation
 
@@ -84,7 +92,7 @@ Zenodo. https://doi.org/10.5281/zenodo.25148922
 
 ## Repository Status
 
-Repository under preparation.
+The repository contains the verified 28-file Zenodo v2.0 research release, accompanied by citation and licensing documentation. Public-release readiness review remains in progress.
 
 The archived research evidence remains version-controlled and preserved independently.
 
